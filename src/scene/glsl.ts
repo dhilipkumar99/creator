@@ -62,7 +62,8 @@ export const figureFrag = /* glsl */ `
     c.rgb+=uC1*exp(-id*95.)*.38*uAura*c.a;
     c.rgb=mix(c.rgb,uC2*1.5+.25,uFlash*.75*c.a);
 
-    // aura: flames hugging the silhouette
+    // aura: flames hugging the silhouette, at AURA opacity
+    const float AURA=.5;
     float n=fbm(vec2(vP.x*7.,vP.y*5.+uTime*.9))*.75+fbm(vec2(vP.x*16.-uTime*.2,vP.y*9.+uTime*1.7))*.25;
     float reach=.018+uAura*.085*smoothstep(.25,.8,n)*(.65+.35*smoothstep(1.1,.3,vP.y));
     float fl=smoothstep(reach,0.,od)*uAura;
@@ -70,9 +71,9 @@ export const figureFrag = /* glsl */ `
 
     // materialise: burn upward out of the plate
     float m=smoothstep(0.,.12,uReveal*1.2-(1.-vP.y)*.9-noise(vP*vec2(26.,36.))*.15);
-    c.a*=m*uFade; ac*=m*uFade;
+    c.a*=m*uFade; ac*=m*uFade*AURA;
     c.rgb+=uC1*1.6*smoothstep(.5,0.,abs(m-.5))*step(uReveal,.999);
-    gl_FragColor=vec4(c.rgb*c.a+ac*(1.-c.a), c.a+(1.-c.a)*min(.35,fl*.3)*m*uFade);
+    gl_FragColor=vec4(c.rgb*c.a+ac*(1.-c.a), c.a+(1.-c.a)*min(.35,fl*.3)*m*uFade*AURA);
   }`;
 
 // ── armour painter: run once per outfit into a texture. Draws the chosen armour over the
