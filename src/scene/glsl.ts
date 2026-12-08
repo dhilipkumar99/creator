@@ -63,7 +63,7 @@ export const figureFrag = /* glsl */ `
     c.rgb=mix(c.rgb,uC2*1.5+.25,uFlash*.75*c.a);
 
     // aura: flames hugging the silhouette, at AURA opacity
-    const float AURA=.5;
+    const float AURA=.25;
     float n=fbm(vec2(vP.x*7.,vP.y*5.+uTime*.9))*.75+fbm(vec2(vP.x*16.-uTime*.2,vP.y*9.+uTime*1.7))*.25;
     float reach=.018+uAura*.085*smoothstep(.25,.8,n)*(.65+.35*smoothstep(1.1,.3,vP.y));
     float fl=smoothstep(reach,0.,od)*uAura;

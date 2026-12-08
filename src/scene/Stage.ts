@@ -23,7 +23,7 @@ export interface Outfit {
   bg: string; floor: string;
 }
 /** Opacity of the class effects: magic circles, emblem and particles. The outline glow has its own AURA in glsl.ts. */
-const AURA = 0.5;
+const AURA = 0.25;
 
 export type Joint = 'head' | 'chest' | 'main' | 'off' | 'feet' | 'aura';
 export const ABILITY_COLOR: Record<Ability, string> = { str: '#ff5a3c', dex: '#5be38a', con: '#ffb43c', int: '#58a8ff', wis: '#b58aff', cha: '#ff6fc0' };
