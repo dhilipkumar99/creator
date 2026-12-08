@@ -63,8 +63,10 @@ const FIELDS: Record<string, Emit[]> = {
 
 const loader = new THREE.TextureLoader();
 const BASE = import.meta.env.BASE_URL;
-const tex = (url: string) => new Promise<THREE.Texture>((res, rej) => loader.load(BASE + url, (t) => { t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4; res(t); }, undefined, rej));
-const loadImage = (url: string) => new Promise<HTMLImageElement>((res, rej) => { const i = new Image(); i.onload = () => res(i); i.onerror = rej; i.src = BASE + url; });
+/** Static hosts hiccup; try a few times before giving up. */
+const retry = async <T>(f: () => Promise<T>, n = 3): Promise<T> => { try { return await f(); } catch (e) { if (!n) throw e; await new Promise((r) => setTimeout(r, 500 * (4 - n))); return retry(f, n - 1); } };
+const tex = (url: string) => retry(() => new Promise<THREE.Texture>((res, rej) => loader.load(BASE + url, (t) => { t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4; res(t); }, undefined, rej)));
+const loadImage = (url: string) => retry(() => new Promise<HTMLImageElement>((res, rej) => { const i = new Image(); i.onload = () => res(i); i.onerror = rej; i.src = BASE + url; }));
 const col = (c: string) => new THREE.Color(c);
 const rnd = (a: number, b: number) => a + Math.random() * (b - a);
 const ease = (t: number) => t * t * (3 - 2 * t);
@@ -179,7 +181,7 @@ export class Stage {
   /** Camera for a step: how close, and at what height (0 feet to 1 head). */
   focus(zoom: number, y: number) { this.zoomTo = zoom; this.focusYTo = y; this.userZoom = 1; }
 
-  dress(o: Outfit) { this.want = o; this.heroBusy = this.heroBusy.then(() => this.apply()).catch((e) => console.error(e)); return this.heroBusy; }
+  dress(o: Outfit) { this.want = o; this.heroBusy = this.heroBusy.then(() => this.apply()).catch((e) => { console.error(e); this.last = null; this.hero.position.y = 0; }); return this.heroBusy; }
 
   async showHologram(on: boolean) {
     this.holoTo = on ? 1 : 0;
@@ -239,8 +241,8 @@ export class Stage {
     if (newHero || changed('blades')) this.setBlades(o);
     if (newHero || changed('feats')) this.setFeats(o);
     if (newHero || changed('motes')) this.setMotes(o);
-    if (changed('floor')) void this.setFloor(o.floor);
-    if (changed('bg')) void this.setBackdrop(o.bg);
+    if (changed('floor')) this.setFloor(o.floor).catch(console.error);
+    if (changed('bg')) this.setBackdrop(o.bg).catch(console.error);
   }
 
   private put(k: string, o?: THREE.Object3D, tick?: (t: number, dt: number) => void, parent: THREE.Object3D = this.around) {
@@ -530,7 +532,7 @@ export class Stage {
 
   /** understandingfood's point-cloud body with prolocbrain's brain inside, coloured by ability. */
   private async makeHologram() {
-    const [body, brain] = await Promise.all(['data/body.bin', 'data/brain.bin'].map(async (u) => new Int16Array(await (await fetch(BASE + u)).arrayBuffer())));
+    const [body, brain] = await Promise.all(['data/body.bin', 'data/brain.bin'].map(async (u) => new Int16Array(await (await retry(async () => { const q = await fetch(BASE + u); if (!q.ok) throw new Error(u); return q; })).arrayBuffer())));
     const pos: number[] = [], st: number[] = [], rn: number[] = [], zn: number[] = [], k = H / 180;
     const add = (x: number, y: number, z: number, zone: number) => { pos.push(x, y, z); const a = Math.random() * 6.28, r = rnd(0.8, 2.6); st.push(Math.cos(a) * r, y + rnd(-1, 1), Math.sin(a) * r); rn.push(Math.random()); zn.push(zone); };
     for (let i = 0; i < body.length; i += 3) {
