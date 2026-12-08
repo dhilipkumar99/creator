@@ -1,0 +1,130 @@
+# trait | rules. "Race: trait" overrides the plain trait for one race
+Bonus feat|You have one extra feat at 1st level (listed under Feats).
+Darkvision|You see in dim light within 60 feet as if it were bright, and in darkness as if it were dim, in shades of gray.
+Superior Darkvision|You see in dim light within 120 feet as if it were bright, and in darkness as if it were dim, in shades of gray.
+Fey Ancestry|You have advantage on saving throws against being charmed, and magic can't put you to sleep.
+Trance|You don't sleep. Four hours of meditation give you the benefit of a long rest's eight hours of sleep.
+Eladrin: Trance|You don't sleep; four hours of meditation replace eight of sleep. After a long rest you can change your season.
+Wizard Cantrip|You know one wizard cantrip of your choice, using Intelligence.
+Mask of the Wild|You can try to hide when only lightly obscured by foliage, heavy rain, falling snow, mist or other natural phenomena.
+Drow Magic|You know Dancing Lights. From 3rd level you can cast Faerie Fire, and from 5th Darkness, once each per long rest, using Charisma.
+Sunlight Sensitivity|You have disadvantage on attack rolls and sight-based Perception checks when you, your target or what you are looking at is in direct sunlight.
+Fey Step|As a bonus action, teleport up to 30 feet to a space you can see, once per short or long rest. From 3rd level it has a seasonal effect (save DC 8 + proficiency + Charisma). Autumn: up to two creatures within 10 feet make a Wisdom save or are charmed for 1 minute. Winter: one creature within 5 feet makes a Wisdom save or is frightened until the end of your next turn. Spring: teleport a willing creature within 5 feet instead. Summer: creatures you choose within 5 feet take fire damage equal to your Charisma modifier (minimum 1).
+Child of the Sea|You have a 30-foot swimming speed and can breathe air and water.
+Friend of the Sea|You can communicate simple ideas with any beast that has a swimming speed.
+Necrotic Resistance|You have resistance to necrotic damage.
+Blessing of the Raven Queen|As a bonus action, teleport up to 30 feet to a space you can see, once per long rest. From 3rd level, you also resist all damage until the start of your next turn, appearing ghostly.
+Dwarven Resilience|You have advantage on saves against poison and resistance to poison damage.
+Stonecunning|On History checks about the origin of stonework, you count as proficient and add double your proficiency bonus.
+Dwarven Toughness|Your hit point maximum rises by 1 per level. (Already counted on this sheet.)
+Armor Training|You are proficient with light and medium armor.
+Duergar Resilience|You have advantage on saves against poison, illusions, and being charmed or paralyzed, and resistance to poison damage.
+Duergar Magic|From 3rd level you can cast Enlarge/Reduce (enlarge only) on yourself, and from 5th Invisibility on yourself, once each per long rest and not in direct sunlight, using Intelligence.
+Lucky|When you roll a 1 on a d20 for an attack, check or save, you can reroll it and must use the new roll.
+Brave|You have advantage on saves against being frightened.
+Nimbleness|You can move through the space of any creature larger than you.
+Naturally Stealthy|You can try to hide when only a creature at least one size larger than you obscures you.
+Stout Resilience|You have advantage on saves against poison and resistance to poison damage.
+Silent Speech|You can speak telepathically to one creature within 30 feet that shares a language with you.
+Gnome Cunning|You have advantage on Intelligence, Wisdom and Charisma saves against magic.
+Natural Illusionist|You know Minor Illusion, using Intelligence.
+Speak with Small Beasts|Through sounds and gestures, you can communicate simple ideas with Small or smaller beasts.
+Artificer's Lore|On History checks about magic items, alchemical objects or technology, you add double your proficiency bonus.
+Tinker|Proficient with tinker's tools. With 1 hour and 10 gp of material, build a Tiny clockwork device (AC 5, 1 HP) that works for 24 hours; up to three at once. Clockwork toy: moves 5 feet a turn in a random direction and makes noise. Fire starter: lights a fire as an action. Music box: plays one song.
+Stone Camouflage|You have advantage on Stealth checks to hide in rocky terrain.
+Skill Versatility|You are proficient in two extra skills (already counted on this sheet).
+Relentless Endurance|When you drop to 0 hit points but aren't killed outright, you can drop to 1 instead. Once per long rest.
+Savage Attacks|When you crit with a melee weapon, roll one of its damage dice one more time and add it.
+Aggressive|As a bonus action, move up to your speed toward an enemy you can see or hear.
+Powerful Build|You count as one size larger for carrying capacity and for what you can push, drag or lift.
+Primal Intuition|You are proficient in two skills from Animal Handling, Insight, Intimidation, Medicine, Nature, Perception and Survival.
+Breath Weapon: fire cone|As an action, exhale fire in a 15-foot cone. Each creature makes a Dexterity save (DC 8 + Constitution + proficiency), taking 2d6 fire damage or half; 3d6 at 6th level, 4d6 at 11th, 5d6 at 16th. Once per short or long rest.
+Breath Weapon: lightning line|As an action, exhale lightning in a line 30 feet long and 5 wide. Each creature makes a Dexterity save (DC 8 + Constitution + proficiency), taking 2d6 lightning damage or half; 3d6 at 6th level, 4d6 at 11th, 5d6 at 16th. Once per short or long rest.
+Breath Weapon: acid line|As an action, exhale acid in a line 30 feet long and 5 wide. Each creature makes a Dexterity save (DC 8 + Constitution + proficiency), taking 2d6 acid damage or half; 3d6 at 6th level, 4d6 at 11th, 5d6 at 16th. Once per short or long rest.
+Breath Weapon: poison cone|As an action, exhale poison in a 15-foot cone. Each creature makes a Constitution save (DC 8 + Constitution + proficiency), taking 2d6 poison damage or half; 3d6 at 6th level, 4d6 at 11th, 5d6 at 16th. Once per short or long rest.
+Fire Resistance|You have resistance to fire damage.
+Lightning Resistance|You have resistance to lightning damage.
+Poison Resistance|You have resistance to poison damage.
+Acid Resistance|You have resistance to acid damage.
+Hellish Resistance|You have resistance to fire damage.
+Infernal Legacy|You know Thaumaturgy. From 3rd level you can cast Hellish Rebuke at 2nd level, and from 5th Darkness, once each per long rest, using Charisma.
+Flight|You can fly at the flying speed on this sheet, but not in medium or heavy armor.
+Celestial Resistance|You have resistance to necrotic and radiant damage.
+Healing Hands|As an action, touch a creature to restore hit points equal to your level. Once per long rest.
+Radiant Soul|From 3rd level, as an action, wings give you a 30-foot flying speed for 1 minute, and once on each of your turns you can deal extra radiant damage equal to your level to one target you damage with an attack or spell. Once per long rest.
+Radiant Consumption|From 3rd level, as an action, you blaze for 1 minute: bright light 10 feet and dim 10 more; at the end of each of your turns you and every creature within 10 feet take radiant damage equal to half your level (round up); and once on each of your turns you deal extra radiant damage equal to your level to one target you damage. Once per long rest.
+Necrotic Shroud|From 3rd level, as an action, creatures within 10 feet that can see you make a Charisma save (DC 8 + proficiency + Charisma) or are frightened until the end of your next turn. For 1 minute, once on each of your turns you deal extra necrotic damage equal to your level to one target you damage. Once per long rest.
+Unending Breath|You can hold your breath indefinitely while you aren't incapacitated.
+Mingle with the Wind|You can cast Levitate once per long rest without components, using Constitution.
+Earth Walk|Difficult terrain of earth or stone costs you no extra movement.
+Merge with Stone|You can cast Pass Without Trace once per long rest without components, using Constitution.
+Reach to the Blaze|You know Produce Flame. From 3rd level you can cast Burning Hands once per long rest, using Constitution.
+Amphibious|You can breathe air and water.
+Call to the Wave|You know Shape Water. From 3rd level you can cast Create or Destroy Water at 2nd level once per long rest, using Constitution.
+Stone's Endurance|When you take damage, you can use your reaction to reduce it by 1d12 + Constitution modifier. Once per short or long rest.
+Mountain Born|You resist cold damage and are used to high altitude, including above 20,000 feet.
+Firbolg Magic|You can cast Detect Magic and Disguise Self (appearing up to 3 feet shorter) once each per short or long rest, using Wisdom.
+Hidden Step|As a bonus action, turn invisible until the start of your next turn or until you attack, roll damage or force a save. Once per short or long rest.
+Speech of Beast and Leaf|Beasts and plants understand your words in a limited way, though you don't understand them. You have advantage on Charisma checks to influence them.
+Talons|Your unarmed strikes with your talons deal 1d4 + Strength slashing damage.
+Expert Forgery|You can copy handwriting and craftwork, with advantage on checks to make forgeries or duplicates.
+Mimicry|You can mimic sounds you have heard, including voices. A listener can tell with Insight against your Deception.
+Feline Agility|When you move on your turn in combat, you can double your speed until the end of the turn. You can't do so again until you move 0 feet on one of your turns.
+Cat's Claws|You have a 20-foot climbing speed, and claws that deal 1d4 + Strength slashing damage as unarmed strikes.
+Fury of the Small|When you damage a creature larger than you with an attack or spell, add your level to the damage. Once per short or long rest.
+Nimble Escape|You can Disengage or Hide as a bonus action.
+Martial Training|You are proficient with two martial weapons of your choice (longsword and warhammer are assumed here) and light armor.
+Saving Face|When you miss an attack or fail a check or save, you gain a bonus equal to the number of allies you can see within 30 feet (maximum +5). Once per short or long rest.
+Long-Limbed|Your reach is 5 feet greater when you make a melee attack on your turn.
+Surprise Attack|If you hit a surprised creature on your first turn of combat, it takes an extra 2d6 damage. Once per combat.
+Pack Tactics|You have advantage on attacks against a creature if one of your allies who isn't incapacitated is within 5 feet of it.
+Bite|Your bite is an unarmed strike dealing 1d6 + Strength piercing damage.
+Cunning Artisan|During a short rest, harvest a slain Small or larger beast, construct, dragon, monstrosity or plant to make a shield, club, javelin, or 1d4 darts or blowgun needles (needs a blade or artisan's tools).
+Hold Breath|You can hold your breath for up to 15 minutes.
+Tortle: Hold Breath|You can hold your breath for up to 1 hour.
+Hungry Jaws|As a bonus action, bite. On a hit you gain temporary hit points equal to your Constitution modifier (minimum 1). Once per short or long rest.
+Magic Resistance|You have advantage on saving throws against spells and other magical effects.
+Satyr: Magic Resistance|You have advantage on saving throws against spells.
+Poison Immunity|You are immune to poison damage and the poisoned condition. You also know Poison Spray, can cast Animal Friendship on snakes at will, and from 3rd level Suggestion once per long rest, using Charisma.
+Claws|Your claws are unarmed strikes dealing 1d4 + Strength slashing damage.
+Shell Defense|As an action, withdraw into your shell: +4 AC and advantage on Strength and Constitution saves, but you are prone, your speed is 0, you have disadvantage on Dexterity saves, can't take reactions, and can only use a bonus action to emerge. Your natural AC is 17 without armor (a shield still helps).
+Control Air and Water|You can cast Fog Cloud; from 3rd level Gust of Wind; and from 5th Wall of Water. Once each per long rest, using Charisma.
+Guardians of the Depths|You resist cold damage and are used to the deep sea.
+Poisonous Skin|A creature that grapples or touches you makes a DC 12 Constitution save or is poisoned for 1 minute (saving at the end of each turn). You can apply the poison to a piercing weapon: on a hit, the same save or 2d4 poison damage. You are immune to poison. You must immerse yourself in water for an hour each day or gain exhaustion.
+Standing Leap|You long jump up to 25 feet and high jump up to 15, with or without a run.
+Leviathan Will|You have advantage on saves against being charmed, frightened, paralyzed, poisoned, stunned or put to sleep.
+Limited Amphibiousness|You breathe air and water but must be submerged at least once every 4 hours or you suffocate. Your natural AC is 12 + Dexterity.
+Ram|Your head and horns are unarmed strikes dealing 1d4 + Strength bludgeoning damage.
+Mirthful Leaps|When you long or high jump, add 1d8 feet to the distance. This costs movement as usual.
+Charge|If you move at least 30 feet straight toward a target and hit it with a melee weapon attack that turn, you can make a hoof attack against it as a bonus action.
+Hooves|Your hooves are unarmed strikes dealing 1d4 + Strength bludgeoning damage.
+Equine Build|You count as one size larger for carrying and pushing. Climbs needing hands and feet cost you 4 extra feet per foot. Medium or smaller creatures may be able to ride you.
+Horns|Your horns are unarmed strikes dealing 1d6 + Strength piercing damage.
+Goring Rush|When you Dash and move at least 20 feet, you can make one horn attack as a bonus action.
+Hammering Horns|After you hit with a melee attack as part of the Attack action, you can use a bonus action to shove that creature (if no more than one size larger, within 5 feet): Strength save (DC 8 + proficiency + Strength) or pushed up to 10 feet.
+Hare-Trigger|You add your proficiency bonus to initiative. (Already counted on this sheet.)
+Leporine Senses|You are proficient in Perception.
+Rabbit Hop|As a bonus action, jump 5 x your proficiency bonus in feet without provoking opportunity attacks, if your speed isn't 0. Uses: proficiency bonus per long rest. Lucky Footwork: when you fail a Dexterity save, use your reaction to add 1d4 (not while prone or at speed 0).
+Fairy Magic|You know Druidcraft. From 3rd level you can cast Faerie Fire, and from 5th Enlarge/Reduce, once each per long rest or with your slots.
+Constructed Resilience|You have advantage on saves against being poisoned and resist poison damage. You don't need to eat, drink or breathe, are immune to disease, and magic can't put you to sleep.
+Sentry's Rest|For a long rest, you spend at least 6 hours inactive but conscious, able to see and hear.
+Integrated Protection|+1 AC (already counted). Armor takes an hour to put on or take off and can't be removed against your will while you live.
+Change Appearance|As an action, change your look and voice, including sex, height and weight, but not your size, basic shape, clothes or gear. You revert when you die.
+Changeling Instincts|You gain two skills from Deception, Insight, Intimidation and Persuasion.
+Shifting|As a bonus action, shift for 1 minute and gain temporary hit points equal to your level + Constitution modifier (minimum 1). Your kind adds more. Beasthide: 1d6 more temporary hit points and +1 AC. Longtooth: a fang attack as a bonus action, 1d6 + Strength piercing. Swiftstride: +10 feet of speed, and a reaction to move 10 feet when a creature ends its turn within 5 feet. Wildhunt: advantage on Wisdom checks, and no creature within 30 feet gains advantage against you. Once per short or long rest.
+Dual Mind|You have advantage on all Wisdom saving throws.
+Mental Discipline|You resist psychic damage.
+Mind Link|You can speak telepathically with a creature you can see within 10 x your level feet. As an action, let it reply this way for 1 hour; one creature at a time.
+Animal Enhancement|At 1st level choose: Manta Glide (fall slowly: reduce falling by 100 feet and glide 2 feet across per foot down), Nimble Climber (climbing speed equal to walking), or Underwater Adaptation (breathe water, swimming speed). At 5th also choose: another of those; Grappling Appendages (1d6 + Strength bludgeoning, and grapple as a bonus action after a hit); Carapace (+1 AC without heavy armor); or Acid Spit (action, 30 feet, Dexterity save DC 8 + Constitution + proficiency or 2d10 acid, rising by 1d10 at 11th and 17th; Constitution modifier times per long rest).
+Chameleon Carapace|Without armor your AC is 13 + Dexterity. As an action, change color to match your surroundings for advantage on Stealth checks to hide.
+Secondary Arms|Two smaller arms can handle objects, open doors, and wield light weapons.
+Sleepless|You don't need sleep and can stay conscious in a long rest, resting quietly. You also have 120-foot telepathy with creatures you can see that understand a language.
+Built for Success|After seeing the result of an attack, check or save, add 1d4 to it. Uses: proficiency bonus per long rest.
+Healing Machine|Mending cast on you lets you spend a Hit Die to heal. Cure Wounds, Healing Word, Mass Cure Wounds, Mass Healing Word and Spare the Dying work on you though you are a construct.
+Mechanical Nature|You resist poison damage, are immune to disease, have advantage on saves against being paralyzed or poisoned, and don't eat, drink or breathe. You rest motionless but conscious for 6 hours.
+Spider Climb|You have a climbing speed equal to your walking speed, and from 3rd level can climb walls and ceilings hands-free. You also don't need to breathe.
+Vampiric Bite|Your fangs are a simple weapon dealing 1d4 + Constitution piercing, with advantage on the attack when you are at half hit points or fewer. When you bite a creature that isn't a construct or undead, either regain hit points equal to the damage or add that much to your next check or attack. Uses: proficiency bonus per long rest.
+Deathless Nature|You have advantage on saves against disease and being poisoned, resist poison damage, and have advantage on death saves. You don't eat, drink, breathe or sleep, and rest for 4 hours while aware.
+Knowledge from a Past Life|When you make a skill check, add 1d6 after seeing the d20. Uses: proficiency bonus per long rest.
+Eerie Token|As a bonus action, pull off a token (a tooth, hair or nail) that regrows after a long rest. Within 10 miles of it you can, as an action, send its holder a 25-word telepathic message, or fall into a trance for up to 1 minute to see and hear as if in its place, which ends the token. Once per long rest.
+Hex Magic|You can cast Disguise Self and Hex once each per long rest without a slot, or with your slots, using Intelligence, Wisdom or Charisma.

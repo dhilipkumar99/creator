@@ -27,3 +27,7 @@ Spell text is from the SRD 5.1 by Wizards of the Coast LLC ([CC BY 4.0](https://
     python3 tools/build_guide.py path/to/rpgbot_5e_class_recommendations.xlsx
 
 Only names and ratings are stored. The article text stays on RPGBOT, which the app links to.
+
+## Printed sheet
+
+`src/ui/print.ts` makes the PDF: a front page of numbers, every ability explained, then the spell list. Its text is `src/data/rulebook.json`, built by `tools/build_rulebook.py` from the SRD 5.1 (CC BY 4.0) and, for anything outside the SRD, the summaries in `tools/text`.

@@ -1,0 +1,361 @@
+# "#id", then "+level spell, spell; ..." for always-prepared spells, then "level|feature|rules"
+#artificer-alchemist
++3 healing word, ray of sickness; 5 flaming sphere, melf's acid arrow; 9 gaseous form, mass healing word; 13 blight, death ward; 17 cloudkill, raise dead
+3|Tool Proficiency|You gain alchemist's supplies (or another artisan's tool if you have them).
+3|Experimental Elixir|After a long rest, fill a flask with an elixir (two at 6th level, three at 15th). Roll a d6, or spend an action and a spell slot to make one of your choice. Drinking or giving it takes an action. 1 Healing: 2d4 + Intelligence hit points. 2 Swiftness: +10 feet of speed for 1 hour. 3 Resilience: +1 AC for 10 minutes. 4 Boldness: +1d4 to attacks and saves for 1 minute. 5 Flight: fly 10 feet for 10 minutes. 6 Transformation: Alter Self for 10 minutes.
+5|Alchemical Savant|When you cast a spell using alchemist's supplies as the focus, add your Intelligence modifier (minimum +1) to one roll that heals or deals acid, fire, necrotic or poison damage.
+9|Restorative Reagents|A creature that drinks your elixir also gains 2d6 + Intelligence temporary hit points. You can cast Lesser Restoration without a slot, Intelligence modifier times per long rest.
+15|Chemical Mastery|You resist acid and poison damage and are immune to being poisoned. Once each per long rest, cast Greater Restoration and Heal without slots or materials.
+#artificer-armorer
++3 magic missile, thunderwave; 5 mirror image, shatter; 9 hypnotic pattern, lightning bolt; 13 fire shield, greater invisibility; 17 passwall, wall of force
+3|Tools of the Trade|You gain heavy armor and smith's tools.
+3|Arcane Armor|As an action, turn armor you wear into Arcane Armor: no Strength requirement, it is a spell focus, it can't be removed against your will, it replaces missing limbs, and you can put it on or take it off as an action.
+3|Armor Model|Choose a model; change it after a short or long rest. You can use Intelligence for its attacks. Guardian: Thunder Gauntlets (1d8 thunder; the target has disadvantage on attacks against others until your next turn) and Defensive Field (bonus action, temporary hit points equal to your level, proficiency bonus times per long rest). Infiltrator: Lightning Launcher (90/300 feet, 1d6 lightning, plus 1d6 once per turn), +5 feet of speed, and advantage on Stealth.
+5|Extra Attack|You attack twice when you take the Attack action.
+9|Armor Modifications|Your armor counts as four items for infusions: armor, boots, helmet and special weapon. You can have two more infused items, if they are in the armor.
+15|Perfected Armor|Guardian: when a Huge or smaller creature you see ends its turn within 30 feet, you can use your reaction to pull it up to 30 feet toward you (Strength save) and, if it is then within 5 feet, attack it; proficiency bonus times per long rest. Infiltrator: a creature you hit with lightning glows; it has disadvantage on attacks against you, the next attack against it has advantage, and if that hits it takes 1d6 more lightning.
+#artificer-artillerist
++3 shield, thunderwave; 5 scorching ray, shatter; 9 fireball, wind wall; 13 ice storm, wall of fire; 17 cone of cold, wall of force
+3|Tool Proficiency|You gain woodcarver's tools.
+3|Eldritch Cannon|As an action, create a Small or Tiny cannon within 5 feet (AC 18, HP 5 x your level; Mending heals 2d6). It lasts 1 hour; free once per long rest, then costs a slot. As a bonus action within 60 feet, fire it and move it up to 15 feet. Flamethrower: 15-foot cone, Dexterity save, 2d8 fire or half. Force Ballista: ranged spell attack, 120 feet, 2d8 force and pushed 5 feet. Protector: you and creatures of your choice within 10 feet gain 1d8 + Intelligence temporary hit points.
+5|Arcane Firearm|After a long rest, carve a wand, staff or rod. Artificer spells cast through it deal an extra 1d8 on one damage roll.
+9|Explosive Cannon|Your cannon's rolls gain 1d8. As an action within 60 feet, detonate it: creatures within 20 feet make a Dexterity save, taking 3d8 force or half.
+15|Fortified Position|You can have two cannons and fire both with one bonus action. You and allies within 10 feet of a cannon have half cover.
+#artificer-battle-smith
++3 heroism, shield; 5 branding smite, warding bond; 9 aura of vitality, conjure barrage; 13 aura of purity, fire shield; 17 banishing smite, mass cure wounds
+3|Tool Proficiency|You gain smith's tools.
+3|Battle Ready|You are proficient with martial weapons and can use Intelligence instead of Strength or Dexterity for attacks and damage with magic weapons.
+3|Steel Defender|A loyal construct shares your initiative and acts right after you. Medium; AC 15; HP 2 + Intelligence + 5 x your level; speed 40 ft; Str 14, Dex 12, Con 14, Int 4, Wis 10, Cha 6; immune to poison, charm and exhaustion; darkvision 60 ft. It moves and reacts on its own but Dodges unless you use a bonus action to order an attack or other action. Rend: your spell attack bonus, 1d8 + proficiency force. Repair (3/day): 2d8 + proficiency HP to a construct or object within 5 feet. Deflect Attack (reaction): disadvantage on an attack against someone else within 5 feet. Mending heals it 2d6; revive it within an hour with smith's tools and a slot.
+5|Extra Attack|You attack twice when you take the Attack action.
+9|Arcane Jolt|Once per turn when your magic weapon or Steel Defender hits, deal 2d6 extra force damage or heal a creature within 30 feet of the target 2d6. Uses: Intelligence modifier per long rest.
+15|Improved Defender|Arcane Jolt becomes 4d6. Your defender gains +2 AC, and Deflect Attack deals the attacker 1d4 + Intelligence force.
+#barbarian-path-of-the-ancestral-guardian
+3|Ancestral Protectors|While raging, the first creature you hit each turn has, until your next turn, disadvantage on attacks against anyone but you, and others it hits resist the damage.
+6|Spirit Shield|While raging, when a creature you can see within 30 feet takes damage, use your reaction to reduce it by 2d6 (3d6 at 10th, 4d6 at 14th).
+10|Consult the Spirits|Cast Augury or Clairvoyance without a slot or materials, using Wisdom; once per short or long rest.
+14|Vengeful Ancestors|Spirit Shield deals the attacker force damage equal to what it prevented.
+#barbarian-path-of-the-battlerager
+3|Battlerager Armor|You can use spiked armor as a weapon. While raging in it, use a bonus action to make a spike attack (1d4 + Strength piercing). A successful grapple also deals 3 piercing.
+6|Reckless Abandon|When you Reckless Attack while raging, gain temporary hit points equal to your Constitution modifier (minimum 1), lost when the rage ends.
+10|Battlerager Charge|You can Dash as a bonus action while raging.
+14|Spiked Retribution|While you rage in spiked armor, a creature within 5 feet that hits you in melee takes 3 piercing damage.
+#barbarian-path-of-the-beast
+3|Form of the Beast|When you rage, grow a natural weapon using Strength. Bite: 1d8 piercing; once per turn on a hit while at less than half HP, regain your proficiency bonus. Claws: 1d6 slashing; one extra claw attack when you attack with them. Tail: 1d8 piercing, reach 10 feet; as a reaction when hit by a creature within 10 feet, add 1d8 to your AC.
+6|Bestial Soul|Your natural weapons are magical. After a short or long rest choose: swimming speed and water breathing; climbing speed even on ceilings; or add an Athletics check to your jump distance in feet.
+10|Infectious Fury|When your natural weapon hits while raging, force a Wisdom save (DC 8 + Constitution + proficiency): on a failure, it must use its reaction to attack a creature you choose, or takes 2d12 psychic. Proficiency bonus times per long rest.
+14|Call the Hunt|When you rage, choose willing creatures within 30 feet, up to your Constitution modifier. You gain 5 temporary HP for each, and until the rage ends each can add 1d6 to one damage roll per turn. Proficiency bonus times per long rest.
+#barbarian-path-of-the-giant
+3|Giant's Power|You learn Giant (or another language) and Druidcraft or Thaumaturgy, using Wisdom.
+3|Giant's Havoc|While raging, add your Rage Damage bonus to thrown weapon hits that use Strength, and you become Large with +5 feet of reach, if there is room.
+6|Elemental Cleaver|When you rage, infuse a weapon: it deals acid, cold, fire, lightning or thunder instead, plus 1d6, gains thrown (20/60), and returns to your hand. Change the type as a bonus action.
+10|Mighty Impel|While raging, as a bonus action throw a Medium or smaller creature in reach to a space you can see within 30 feet (Strength save, DC 8 + proficiency + Strength, if unwilling). It falls if not on a surface.
+14|Demiurgic Colossus|In your rage your reach rises by 10 feet instead and you can be Large or Huge; Mighty Impel moves Large creatures; Elemental Cleaver deals 2d6.
+#barbarian-path-of-the-storm-herald
+3|Storm Aura|While raging, a 10-foot aura. When you rage and as a bonus action each turn it activates (save DC 8 + proficiency + Constitution). Desert: all others take 2 fire (3 at 5th, 4 at 10th, 5 at 15th, 6 at 20th). Sea: one creature makes a Dexterity save, 1d6 lightning or half (2d6 at 10th, 3d6 at 15th, 4d6 at 20th). Tundra: creatures you choose gain 2 temporary HP (rising as Desert). Choose again at each level.
+6|Storm Soul|Desert: resist fire, ignore extreme heat, light objects by touch. Sea: resist lightning, breathe water, swim 30 feet. Tundra: resist cold, ignore extreme cold, freeze a 5-foot cube of water by touch.
+10|Shielding Storm|Creatures you choose in your aura share your Storm Soul resistance.
+14|Raging Storm|Desert: when a creature in your aura hits you, reaction: Dexterity save or half your level in fire. Sea: when you hit a creature in it, reaction: Strength save or prone. Tundra: when the aura activates, one creature makes a Strength save or has speed 0 until your next turn.
+#barbarian-path-of-the-totem-warrior
+3|Spirit Seeker|You can cast Beast Sense and Speak with Animals as rituals.
+3|Totem Spirit|Choose, while raging. Bear: resist all damage but psychic. Eagle (no heavy armor): opportunity attacks against you have disadvantage and you Dash as a bonus action. Wolf: your friends have advantage on melee attacks against enemies within 5 feet of you. Elk: +15 feet of speed. Tiger: +10 feet to long jumps, +3 to high.
+6|Aspect of the Beast|Choose. Bear: double carrying capacity and advantage on Strength checks to push, pull, lift or break. Eagle: see a mile clearly, and dim light doesn't hinder Perception. Wolf: track at a fast pace, and move stealthily at a normal one. Elk: double travel pace for you and up to ten companions. Tiger: two skills from Athletics, Acrobatics, Stealth and Survival.
+10|Spirit Walker|You can cast Commune with Nature as a ritual.
+14|Totemic Attunement|Choose, while raging. Bear: enemies within 5 feet have disadvantage on attacks against anyone but you or another with this. Eagle: fly at your walking speed, falling if you end a turn aloft. Wolf: bonus action to knock a Large or smaller creature prone when you hit it. Elk: bonus action to move through a Large or smaller creature (Strength save or prone and 1d12 + Strength bludgeoning). Tiger: after moving 20 feet straight at a Large or smaller target, bonus action for an extra attack.
+#barbarian-path-of-wild-magic
+3|Magic Awareness|As an action, until the end of your next turn sense spells and magic items within 60 feet and a spell's school. Proficiency bonus times per long rest.
+3|Wild Surge|When you rage, roll a d8 (save DC 8 + proficiency + Constitution). 1: creatures you choose within 30 feet make a Constitution save or take 1d12 necrotic, and you gain 1d12 temporary HP. 2: teleport 30 feet, now and as a bonus action each turn. 3: a spirit near a creature within 30 feet explodes at the end of your turn: Dexterity save or 1d6 force within 5 feet; repeat as a bonus action. 4: your weapon becomes force damage, light and thrown (20/60), and returns. 5: creatures that hit you take 1d6 force. 6: you and allies within 10 feet gain +1 AC. 7: ground within 15 feet is difficult terrain for enemies. 8: a bolt strikes a creature within 30 feet: Constitution save or 1d6 radiant and blinded until your next turn; repeat as a bonus action.
+6|Bolstering Magic|As an action, touch a creature: for 10 minutes it rolls a d3 and adds it to attacks and checks; or it regains a spell slot of up to a d3's level (once per creature per long rest). Proficiency bonus times per long rest.
+10|Unstable Backlash|While raging, when you take damage or fail a save, use your reaction to roll a new Wild Surge, replacing the old one.
+14|Controlled Surge|Roll Wild Surge twice and choose. On doubles, choose any effect.
+#barbarian-path-of-the-zealot
+3|Divine Fury|While raging, the first creature you hit each turn takes an extra 1d6 + half your level radiant or necrotic damage (chosen when you gain this).
+3|Warrior of the Gods|Spells that bring you back to life need no material components.
+6|Fanatical Focus|Once per rage, reroll a failed saving throw and use the new roll.
+10|Zealous Presence|As a bonus action, up to ten creatures within 60 feet that hear you gain advantage on attacks and saves until your next turn. Once per long rest.
+14|Rage beyond Death|While raging, 0 hit points doesn't knock you out. You still make death saves, but would die only when the rage ends with you at 0 hit points.
+#bard-college-of-creation
+3|Mote of Potential|Your Bardic Inspiration carries a mote. Used on a check: roll the die twice and choose. On an attack: the target and creatures you choose within 5 feet of it make a Constitution save or take thunder damage equal to the die. On a save: the user gains temporary HP equal to the die + your Charisma.
+3|Performance of Creation|As an action, create a nonmagical item worth up to 20 x your level gp, Medium or smaller (Large at 6th, Huge at 14th), within 10 feet. It lasts proficiency bonus hours. Once per long rest, or spend a 2nd-level or higher slot.
+6|Animating Performance|As an action, animate a Large or smaller item within 30 feet as a Dancing Item for 1 hour: AC 16, HP 10 + 5 x your level, speed 30 ft, fly 30 ft hover; it acts after you and obeys your bonus action. Slam: your spell attack bonus, 1d10 + proficiency force. Creatures starting within 10 feet speed up or slow by 10 feet, your choice. Once per long rest, or a 3rd-level or higher slot.
+14|Creative Crescendo|Performance of Creation makes items up to your Charisma modifier in number (one of the maximum size, the rest Small or Tiny), with no gold limit.
+#bard-college-of-eloquence
+3|Silver Tongue|On Persuasion and Deception checks, treat a d20 roll of 9 or lower as a 10.
+3|Unsettling Words|As a bonus action, spend a Bardic Inspiration: a creature within 60 feet subtracts the die from its next save before your next turn.
+6|Unfailing Inspiration|If a creature uses your Bardic Inspiration and still fails, it keeps the die.
+6|Universal Speech|As an action, up to Charisma modifier creatures within 60 feet understand you for 1 hour, whatever their language. Once per long rest, or spend a slot.
+14|Infectious Inspiration|When a creature succeeds using your Bardic Inspiration, use your reaction to give a free one to another creature within 60 feet. Charisma modifier times per long rest.
+#bard-college-of-glamour
+3|Mantle of Inspiration|As a bonus action, spend a Bardic Inspiration: up to Charisma modifier creatures within 60 feet gain 5 temporary HP (8 at 5th, 11 at 10th, 14 at 15th) and can use a reaction to move their speed without provoking.
+3|Enthralling Performance|After performing for 1 minute, up to Charisma modifier humanoids within 60 feet make a Wisdom save or are charmed for 1 hour, idolizing you. Once per short or long rest.
+6|Mantle of Majesty|As a bonus action, for 1 minute (concentration) cast Command as a bonus action each turn without a slot; creatures charmed by you fail automatically. Once per long rest.
+14|Unbreakable Majesty|As a bonus action, for 1 minute, a creature that first attacks you on a turn makes a Charisma save or must choose another target; if it succeeds, it has disadvantage on saves against your spells on your next turn. Once per short or long rest.
+#bard-college-of-spirits
+3|Guiding Whispers|You know Guidance, with a range of 60 feet.
+3|Spiritual Focus|You can use a candle, crystal ball, skull, spirit board or tarokka deck as a focus. From 6th level, spells cast through it add 1d6 to one damage or healing roll.
+3|Tales from Beyond|As a bonus action, spend a Bardic Inspiration and roll the die for a tale to hold. As an action, bestow it on a creature within 30 feet. 1 Clever Animal: for 10 minutes it adds the die to Intelligence, Wisdom and Charisma checks. 2 Duelist: melee spell attack for two dice + Charisma force. 3 Friends: it and one other within 5 feet regain a die + Charisma. 4 Runaway: it can teleport 30 feet as a reaction, and up to Charisma others. 5 Avenger: for 1 minute, those hitting it in melee take a die of force. 6 Hero: a die + your level temporary HP and +10 speed. 7 Fey: Wisdom save or incapacitated until its next turn ends. 8 Dark: it is invisible until its next turn ends or it hits, which deals a die of necrotic and frightens. 9 Giant: those within 30 feet of it make a Strength save, three dice force and prone, or half. 10 Dragon: 30-foot cone, four dice fire or half. 11 Angel: regains two dice + Charisma and ends a condition. 12 Mind-Bender: Intelligence save or three dice psychic and stunned.
+6|Spirit Session|In an hour-long ritual with up to proficiency bonus creatures, learn one divination or necromancy spell of a level up to the number taking part (maximum 6th) that you can cast, until your next long rest.
+14|Mystical Connection|Roll Tales from Beyond twice and choose; on doubles, choose any.
+#bard-college-of-swords
+3|Bonus Proficiencies|You gain medium armor and scimitars, and can use a weapon as a focus.
+3|Fighting Style|Choose Dueling (+2 damage with a one-handed melee weapon and no other weapon) or Two-Weapon Fighting (add your modifier to off-hand damage).
+3|Blade Flourish|When you take the Attack action, your speed rises by 10 feet that turn, and once per turn when a weapon attack hits you can spend a Bardic Inspiration to deal the die as extra damage and: Defensive, add it to your AC until your next turn; Slashing, deal it also to another creature within 5 feet of you; Mobile, push the target 5 feet + the roll and use your reaction to follow.
+6|Extra Attack|You attack twice when you take the Attack action.
+14|Master's Flourish|You can roll a d6 for a flourish instead of spending Bardic Inspiration.
+#bard-college-of-valor
+3|Bonus Proficiencies|You gain medium armor, shields and martial weapons.
+3|Combat Inspiration|A creature with your Bardic Inspiration can also add the die to weapon damage, or use its reaction to add it to its AC against an attack.
+6|Extra Attack|You attack twice when you take the Attack action.
+14|Battle Magic|When you cast a bard spell with your action, you can make one weapon attack as a bonus action.
+#bard-college-of-whispers
+3|Psychic Blades|Once per round when a weapon attack hits, spend a Bardic Inspiration to deal an extra 2d6 psychic (3d6 at 5th, 5d6 at 10th, 8d6 at 15th).
+3|Words of Terror|After 1 minute alone with a humanoid, it makes a Wisdom save or is frightened of you or another for 1 hour or until attacked, and doesn't know you tried. Once per short or long rest.
+6|Mantle of Whispers|When a humanoid dies within 30 feet, use your reaction to take its shadow. As an action, wear its appearance for 1 hour with its surface knowledge, +5 to Deception against Insight. Once per short or long rest.
+14|Shadow Lore|As an action, one creature within 30 feet makes a Wisdom save or is charmed for 8 hours, obeying out of fear for its secrets (but not risking its life or attacking for you). Once per long rest.
+#cleric-arcana-domain
++1 detect magic, magic missile; 3 magic weapon, nystul's magic aura; 5 dispel magic, magic circle; 7 arcane eye, leomund's secret chest; 9 planar binding, teleportation circle
+1|Arcane Initiate|You gain Arcana and two wizard cantrips, which count as cleric cantrips.
+2|Channel Divinity: Arcane Abjuration|As an action, one celestial, elemental, fey or fiend within 30 feet makes a Wisdom save or is turned for 1 minute or until hurt. From 5th level it is banished for 1 minute if its challenge is 1/2 or lower (1 at 8th, 2 at 11th, 3 at 14th, 4 at 17th).
+6|Spell Breaker|When you heal an ally with a spell of 1st level or higher, you can end one spell on it of that slot's level or lower.
+8|Potent Spellcasting|Add your Wisdom modifier to cleric cantrip damage.
+17|Arcane Mastery|Choose a 6th-, 7th-, 8th- and 9th-level wizard spell. They are always prepared domain spells.
+#cleric-death-domain
++1 false life, ray of sickness; 3 blindness/deafness, ray of enfeeblement; 5 animate dead, vampiric touch; 7 blight, death ward; 9 antilife shell, cloudkill
+1|Bonus Proficiency|You gain martial weapons.
+1|Reaper|You know one necromancy cantrip from any list. Necromancy cantrips that target one creature can target two within 5 feet of each other.
+2|Channel Divinity: Touch of Death|When you hit with a melee attack, deal 5 + twice your level extra necrotic damage.
+6|Inescapable Destruction|Your cleric spells and Channel Divinity ignore necrotic resistance.
+8|Divine Strike|Once per turn when a weapon attack hits, deal an extra 1d8 necrotic (2d8 at 14th).
+17|Improved Reaper|1st- to 5th-level necromancy spells that target one creature can target two within 5 feet of each other.
+#cleric-forge-domain
++1 identify, searing smite; 3 heat metal, magic weapon; 5 elemental weapon, protection from energy; 7 fabricate, wall of fire; 9 animate objects, creation
+1|Bonus Proficiencies|You gain heavy armor and smith's tools.
+1|Blessing of the Forge|After a long rest, a nonmagical weapon or suit of armor you touch gains +1 (attack and damage, or AC) until your next long rest.
+2|Channel Divinity: Artisan's Blessing|In an hour-long ritual, turn metal worth up to 100 gp into a metal item of that value, or copy a nonmagical document or metal object.
+6|Soul of the Forge|You resist fire, and have +1 AC in heavy armor.
+8|Divine Strike|Once per turn when a weapon attack hits, deal an extra 1d8 fire (2d8 at 14th).
+17|Saint of Forge and Fire|You are immune to fire, and in heavy armor resist nonmagical bludgeoning, piercing and slashing.
+#cleric-grave-domain
++1 bane, false life; 3 gentle repose, ray of enfeeblement; 5 revivify, vampiric touch; 7 blight, death ward; 9 antilife shell, raise dead
+1|Circle of Mortality|When you heal a creature at 0 hit points with a spell, treat the dice as their maximum. You know Spare the Dying, which you can cast at 30 feet as a bonus action.
+1|Eyes of the Grave|As an action, until the end of your next turn know the location of undead within 60 feet not behind total cover or warded from divination. Wisdom modifier times per long rest.
+2|Channel Divinity: Path to the Grave|As an action, curse a creature within 30 feet until the end of your next turn: the next attack by you or an ally that hits it has all its damage doubled (it is vulnerable), ending the curse.
+6|Sentinel at Death's Door|When you or a creature within 30 feet suffers a critical hit, use your reaction to make it a normal hit. Wisdom modifier times per long rest.
+8|Potent Spellcasting|Add your Wisdom modifier to cleric cantrip damage.
+17|Keeper of Souls|Once per turn, when an enemy dies within 60 feet, you or a creature within 60 feet regains hit points equal to its Hit Dice.
+#cleric-knowledge-domain
++1 command, identify; 3 augury, suggestion; 5 nondetection, speak with dead; 7 arcane eye, confusion; 9 legend lore, scrying
+1|Blessings of Knowledge|You learn two languages and two skills from Arcana, History, Nature and Religion, with double proficiency bonus in those skills.
+2|Channel Divinity: Knowledge of the Ages|As an action, gain proficiency with one skill or tool for 10 minutes.
+6|Channel Divinity: Read Thoughts|As an action, a creature within 60 feet makes a Wisdom save or you read its surface thoughts for 1 minute. During that time you can use an action to end this and cast Suggestion on it without a slot; it fails the save.
+8|Potent Spellcasting|Add your Wisdom modifier to cleric cantrip damage.
+17|Visions of the Past|Meditate up to Wisdom score minutes to see an object's past owners or the recent events of a place. Once per short or long rest.
+#cleric-life-domain
++1 bless, cure wounds; 3 lesser restoration, spiritual weapon; 5 beacon of hope, revivify; 7 death ward, guardian of faith; 9 mass cure wounds, raise dead
+#cleric-light-domain
++1 burning hands, faerie fire; 3 flaming sphere, scorching ray; 5 daylight, fireball; 7 guardian of faith, wall of fire; 9 flame strike, scrying
+1|Bonus Cantrip|You know Light.
+1|Warding Flare|When a creature you can see within 30 feet attacks you, use your reaction to give it disadvantage (unless it can't be blinded). Wisdom modifier times per long rest.
+2|Channel Divinity: Radiance of the Dawn|As an action, dispel magical darkness within 30 feet; hostile creatures there make a Constitution save, taking 2d10 + your level radiant or half.
+6|Improved Flare|You can use Warding Flare to protect others within 30 feet.
+8|Potent Spellcasting|Add your Wisdom modifier to cleric cantrip damage.
+17|Corona of Light|As an action, shed sunlight for 1 minute (bright 60 feet, dim 30 more). Enemies in the bright light have disadvantage on saves against fire and radiant spells.
+#cleric-nature-domain
++1 animal friendship, speak with animals; 3 barkskin, spike growth; 5 plant growth, wind wall; 7 dominate beast, grasping vine; 9 insect plague, tree stride
+1|Acolyte of Nature|You know one druid cantrip and gain Animal Handling, Nature or Survival.
+1|Bonus Proficiency|You gain heavy armor.
+2|Channel Divinity: Charm Animals and Plants|As an action, beasts and plants within 30 feet that can see you make a Wisdom save or are charmed and friendly for 1 minute or until hurt.
+6|Dampen Elements|When you or a creature within 30 feet takes acid, cold, fire, lightning or thunder damage, use your reaction to give resistance against it.
+8|Divine Strike|Once per turn when a weapon attack hits, deal an extra 1d8 cold, fire or lightning (2d8 at 14th).
+17|Master of Nature|As a bonus action, command the creatures you charmed with your Channel Divinity.
+#cleric-order-domain
++1 command, heroism; 3 hold person, zone of truth; 5 mass healing word, slow; 7 compulsion, locate creature; 9 commune, dominate person
+1|Bonus Proficiencies|You gain heavy armor, and Intimidation or Persuasion.
+1|Voice of Authority|When you cast a spell with a slot on an ally, one ally it targets can use its reaction to make a weapon attack against a creature you can see.
+2|Channel Divinity: Order's Demand|As an action, creatures of your choice within 30 feet that see or hear you make a Wisdom save or are charmed until the end of your next turn or until hurt, and can be made to drop what they hold.
+6|Embodiment of the Law|Cast an enchantment spell with a slot as a bonus action instead of an action. Wisdom modifier times per long rest.
+8|Divine Strike|Once per turn when a weapon attack hits, deal an extra 1d8 psychic (2d8 at 14th).
+17|Order's Wrath|When your Divine Strike hits, curse the target until your next turn: the next ally to hit it deals an extra 2d8 psychic.
+#cleric-peace-domain
++1 heroism, sanctuary; 3 aid, warding bond; 5 beacon of hope, sending; 7 aura of purity, otiluke's resilient sphere; 9 greater restoration, rary's telepathic bond
+1|Implement of Peace|You gain Insight, Performance or Persuasion.
+1|Emboldening Bond|As an action, bond up to proficiency bonus willing creatures within 30 feet (you can be one) for 10 minutes. While within 30 feet of another bonded creature, each can add 1d4 to one attack, check or save per turn. Proficiency bonus times per long rest.
+2|Channel Divinity: Balm of Peace|As an action, move your speed without provoking; each creature you pass within 5 feet of regains 2d6 + Wisdom hit points, once.
+6|Protective Bond|When a bonded creature is about to take damage, another within 30 feet can use its reaction to teleport within 5 feet of it and take all the damage instead.
+8|Potent Spellcasting|Add your Wisdom modifier to cleric cantrip damage.
+17|Expansive Bond|Both bond features reach 60 feet, and a creature taking damage through Protective Bond resists it.
+#cleric-tempest-domain
++1 fog cloud, thunderwave; 3 gust of wind, shatter; 5 call lightning, sleet storm; 7 control water, ice storm; 9 destructive wave, insect plague
+1|Bonus Proficiencies|You gain martial weapons and heavy armor.
+1|Wrath of the Storm|When a creature within 5 feet hits you, use your reaction: Dexterity save, 2d8 lightning or thunder, or half. Wisdom modifier times per long rest.
+2|Channel Divinity: Destructive Wrath|When you roll lightning or thunder damage, deal the maximum instead.
+6|Thunderous Strike|When you deal lightning damage to a Large or smaller creature, push it up to 10 feet.
+8|Divine Strike|Once per turn when a weapon attack hits, deal an extra 1d8 thunder (2d8 at 14th).
+17|Stormborn|You fly at your walking speed when not underground or indoors.
+#cleric-trickery-domain
++1 charm person, disguise self; 3 mirror image, pass without trace; 5 blink, dispel magic; 7 dimension door, polymorph; 9 dominate person, modify memory
+1|Blessing of the Trickster|As an action, touch another willing creature to give it advantage on Stealth checks for 1 hour or until you use this again.
+2|Channel Divinity: Invoke Duplicity|As an action, create an illusory double within 30 feet for 1 minute (concentration). Move it 30 feet as a bonus action (within 120 feet). You can cast spells as if from its space, and have advantage on attacks when you and it are both within 5 feet of the target.
+6|Channel Divinity: Cloak of Shadows|As an action, turn invisible until the end of your next turn or until you attack or cast.
+8|Divine Strike|Once per turn when a weapon attack hits, deal an extra 1d8 poison (2d8 at 14th).
+17|Improved Duplicity|You create up to four doubles and can move any of them with one bonus action.
+#cleric-twilight-domain
++1 faerie fire, sleep; 3 moonbeam, see invisibility; 5 aura of vitality, leomund's tiny hut; 7 aura of life, greater invisibility; 9 circle of power, mislead
+1|Bonus Proficiencies|You gain martial weapons and heavy armor.
+1|Eyes of Night|You have 300-foot darkvision. As an action, share it with up to Wisdom modifier willing creatures within 10 feet for 1 hour; once per long rest, or spend a slot.
+1|Vigilant Blessing|As an action, a creature you touch (or you) has advantage on its next initiative roll.
+2|Channel Divinity: Twilight Sanctuary|As an action, a 30-foot sphere of dim light surrounds you for 1 minute. When a creature ends its turn in it, you can give it 1d6 + your level temporary HP or end charm or fear on it.
+6|Steps of Night|As a bonus action in dim light or darkness, fly at your walking speed for 1 minute. Proficiency bonus times per long rest.
+8|Divine Strike|Once per turn when a weapon attack hits, deal an extra 1d8 radiant (2d8 at 14th).
+17|Twilight Shroud|You and allies in your Twilight Sanctuary have half cover.
+#cleric-war-domain
++1 divine favor, shield of faith; 3 magic weapon, spiritual weapon; 5 crusader's mantle, spirit guardians; 7 freedom of movement, stoneskin; 9 flame strike, hold monster
+1|Bonus Proficiencies|You gain martial weapons and heavy armor.
+1|War Priest|When you take the Attack action, make one weapon attack as a bonus action. Wisdom modifier times per long rest.
+2|Channel Divinity: Guided Strike|When you make an attack roll, gain +10 to it, after seeing the roll but before the outcome.
+6|Channel Divinity: War God's Blessing|When a creature within 30 feet attacks, use your reaction to give it +10 to the roll.
+8|Divine Strike|Once per turn when a weapon attack hits, deal an extra 1d8 of the weapon's damage (2d8 at 14th).
+17|Avatar of Battle|You resist nonmagical bludgeoning, piercing and slashing damage.
+#druid-circle-of-dreams
+2|Balm of the Summer Court|You have a pool of d6s equal to your level. As a bonus action, a creature within 120 feet regains dice you spend (up to half your level) and 1 temporary HP per die. Regained on a long rest.
+6|Hearth of Moonlight and Shadow|During a short or long rest, ward a 30-foot sphere: you and allies have total cover's privacy (no outside light or sight) and +5 to Stealth and Perception.
+10|Hidden Paths|As a bonus action, teleport up to 60 feet, or as an action teleport a willing creature up to 30 feet. Wisdom modifier times per long rest.
+14|Walker in Dreams|After a short rest, cast Dream (as yourself), Scrying, or a Teleportation Circle to the last place you took a long rest, without a slot. Once per long rest.
+#druid-circle-of-the-moon
+2|Combat Wild Shape|You can Wild Shape as a bonus action. In beast form, use a bonus action to spend a spell slot and regain 1d8 hit points per slot level.
+2|Circle Forms|You can become a beast of challenge 1, or from 6th level a third of your level (round down).
+6|Primal Strike|Your attacks in beast form count as magical.
+10|Elemental Wild Shape|Spend two Wild Shape uses to become an air, earth, fire or water elemental.
+14|Thousand Forms|You can cast Alter Self at will.
+#druid-circle-of-the-shepherd
+2|Speech of the Woods|You know Sylvan, and beasts understand you and you them.
+2|Spirit Totem|As a bonus action, summon a spirit to a point within 60 feet with a 30-foot aura for 1 minute; move it 60 feet as a bonus action. Bear: allies gain 5 + your level temporary HP and advantage on Strength checks and saves. Hawk: use your reaction to give advantage on an attack at a target in the aura; advantage on Perception for you and allies. Unicorn: advantage on checks to detect creatures, and when you heal with a slot, creatures you choose in it regain your level. Once per short or long rest.
+6|Mighty Summoner|Beasts and fey you conjure gain 2 HP per Hit Die and magical natural attacks.
+10|Guardian Spirit|When a beast or fey you conjured ends its turn in your totem's aura, it regains half your level.
+14|Faithful Summons|If reduced to 0 hit points or incapacitated against your will, you are protected as if by Conjure Animals cast with a 9th-level slot: four beasts of challenge 2 or lower for 1 hour. Once per long rest.
+#druid-circle-of-spores
++2 chill touch; 3 blindness/deafness, gentle repose; 5 animate dead, gaseous form; 7 blight, confusion; 9 cloudkill, contagion
+2|Halo of Spores|When a creature within 10 feet moves there or starts its turn there, use your reaction: Constitution save or 1d4 necrotic (1d6 at 6th, 1d8 at 10th, 1d10 at 14th).
+2|Symbiotic Entity|As an action, spend a Wild Shape use to gain 4 temporary HP per level. For 10 minutes or until they are gone, Halo of Spores rolls its die twice and your melee weapon hits deal an extra 1d6 necrotic.
+6|Fungal Infestation|When a Small or Medium beast or humanoid dies within 10 feet, use your reaction to raise it as a 1-HP zombie for 1 hour that only takes the Attack action for one attack. Wisdom modifier times per long rest.
+10|Spreading Spores|As a bonus action while Symbiotic Entity is active, throw spores up to 30 feet into a 10-foot cube for 1 minute: creatures entering or starting there suffer your Halo of Spores. You can't use the reaction meanwhile.
+14|Fungal Body|You can't be blinded, deafened, frightened or poisoned, and a critical hit against you counts as normal unless you are incapacitated.
+#druid-circle-of-stars
++2 guidance, guiding bolt
+2|Star Map|While holding your map you have Guidance and Guiding Bolt prepared, and can cast Guiding Bolt without a slot proficiency bonus times per long rest.
+2|Starry Form|As a bonus action, spend a Wild Shape use to glow for 10 minutes. Archer: now and as a bonus action, ranged spell attack within 60 feet for 1d8 + Wisdom radiant. Chalice: when you heal with a slot, you or a creature within 30 feet regains 1d8 + Wisdom. Dragon: treat 9 or lower as 10 on Intelligence and Wisdom checks and concentration saves.
+6|Cosmic Omen|After a long rest, roll a die. Even (Weal): use your reaction to add 1d6 to an attack, check or save within 30 feet. Odd (Woe): subtract 1d6. Proficiency bonus times per long rest.
+10|Twinkling Constellations|Archer and Chalice dice become 2d8; Dragon lets you fly 20 feet (hover). You can change constellation at the start of each turn.
+14|Full of Stars|In Starry Form you resist bludgeoning, piercing and slashing.
+#druid-circle-of-wildfire
++2 burning hands, cure wounds; 3 flaming sphere, scorching ray; 5 plant growth, revivify; 7 aura of life, fire shield; 9 flame strike, mass cure wounds
+2|Summon Wildfire Spirit|As an action, spend a Wild Shape use to call a spirit within 30 feet for 1 hour; others within 10 feet of it make a Dexterity save or take 2d6 fire. Small; AC 13; HP 5 + 5 x your level; speed 30 ft, fly 30 ft hover; immune to fire. It acts after you and Dodges unless you use a bonus action. Flame Seed: your spell attack, 60 feet, 1d6 + proficiency fire. Fiery Teleportation: it and willing creatures within 5 feet teleport 15 feet; others within 5 feet of where it left make a Dexterity save or take 1d6 + proficiency fire.
+6|Enhanced Bond|With your spirit out, fire and healing spells add 1d8 to one roll, and can originate from it.
+10|Cauterizing Flames|When a Small or larger creature dies within 30 feet of you or your spirit, a flame appears there for 1 minute. When a creature enters it, use your reaction to heal it or burn it for 2d10 + Wisdom. Proficiency bonus times per long rest.
+14|Blazing Revival|If your spirit is within 120 feet when you drop to 0, it can drop to 0 instead: you regain half your hit points and stand. Once per long rest.
+#fighter-arcane-archer
+3|Arcane Archer Lore|You gain Arcana or Nature, and Prestidigitation or Druidcraft.
+3|Arcane Shot|Once per turn when a longbow or shortbow arrow hits, apply a known option (2 known; 3 at 7th, 4 at 10th, 5 at 15th, 6 at 18th). Twice per short or long rest. DC 8 + proficiency + Intelligence. At 18th, 2d6 becomes 4d6. Banishing: Charisma save or banished until its next turn ends (2d6 force at 18th). Beguiling: 2d6 psychic, Wisdom save or charmed by an ally. Bursting: 2d6 force to it and all within 10 feet. Enfeebling: 2d6 necrotic, Constitution save or halved weapon damage. Grasping: 2d6 poison, -10 speed, 2d6 slashing on its first move each turn for 1 minute (Athletics to remove). Piercing: 30-foot line, Dexterity save, weapon damage + 1d6 piercing or half. Seeking: target one seen in the last minute, no attack roll: Dexterity save, weapon damage + 1d6 force or half. Shadow: 2d6 psychic, Wisdom save or sees only 5 feet.
+7|Magic Arrow|Your nonmagical arrows count as magical.
+7|Curving Shot|When a magic arrow misses, use a bonus action to reroll against another target within 60 feet of the first.
+15|Ever-Ready Shot|If you have no Arcane Shot uses when you roll initiative, regain one.
+#fighter-banneret
+3|Rallying Cry|When you use Second Wind, up to three allies within 60 feet regain hit points equal to your fighter level.
+7|Royal Envoy|You gain Persuasion (or another social skill), with double proficiency bonus on Persuasion checks.
+10|Inspiring Surge|When you Action Surge, one ally within 60 feet can use its reaction to make a weapon attack (two allies at 18th).
+15|Bulwark|When you reroll an Intelligence, Wisdom or Charisma save with Indomitable, one ally within 60 feet that failed the same save can reroll too.
+#fighter-battle-master
+3|Combat Superiority|You have four d8 superiority dice (five at 7th, six at 15th; d10 at 10th, d12 at 18th), regained on a short or long rest. You know three maneuvers (five at 7th, seven at 10th, nine at 15th). DC 8 + proficiency + Strength or Dexterity. One maneuver per attack.
+3|Maneuvers to choose from|Each spends one superiority die, rolled as described. Saves use your maneuver DC. Ambush: add the die to a Stealth check or initiative roll. Bait and Switch: spend 5 feet of movement to swap places with a willing creature within 5 feet, without provoking; one of you adds the die to AC until your next turn. Brace: when a creature enters your reach, use your reaction to make a melee weapon attack, adding the die to damage. Commander's Strike: give up one attack and use your bonus action; an ally that sees or hears you uses its reaction to make a weapon attack, adding the die to damage. Commanding Presence: add the die to an Intimidation, Performance or Persuasion check. Disarming Attack: on a hit, add the die to damage; Strength save or it drops one held item of your choice. Distracting Strike: on a hit, add the die to damage; the next attack against it by someone else before your next turn has advantage. Evasive Footwork: when you move, add the die to AC until you stop. Feinting Attack: as a bonus action, your next attack this turn against a creature within 5 feet has advantage and adds the die to damage. Goading Attack: on a hit, add the die to damage; Wisdom save or disadvantage on attacks against anyone but you until the end of your next turn. Grappling Strike: after a melee hit on your turn, use a bonus action to grapple, adding the die to Athletics. Lunging Attack: +5 feet of reach for one melee attack, adding the die to damage. Maneuvering Attack: on a hit, add the die to damage; an ally uses its reaction to move half its speed without provoking from the target. Menacing Attack: on a hit, add the die to damage; Wisdom save or frightened of you until the end of your next turn. Parry: when hurt by a melee attack, use your reaction to reduce it by the die + Dexterity. Precision Attack: add the die to a weapon attack roll before knowing if it hits. Pushing Attack: on a hit, add the die to damage; a Large or smaller target makes a Strength save or is pushed up to 15 feet. Quick Toss: as a bonus action, draw and throw a thrown weapon, adding the die to damage. Rally: as a bonus action, an ally that sees or hears you gains die + Charisma temporary hit points. Riposte: when a creature misses you in melee, use your reaction to attack it, adding the die to damage. Sweeping Attack: when you hit in melee, if the roll would also hit another creature within 5 feet of it and in your reach, that one takes the die in damage. Tactical Assessment: add the die to a History, Insight or Investigation check. Trip Attack: on a hit, add the die to damage; a Large or smaller target makes a Strength save or falls prone.
+3|Student of War|You gain one artisan's tool.
+7|Know Your Enemy|After 1 minute watching a creature, learn whether it is equal, better or worse than you in two of: Strength, Dexterity, Constitution, AC, current HP, total levels, fighter levels.
+15|Relentless|If you have no superiority dice when you roll initiative, regain one.
+#fighter-cavalier
+3|Bonus Proficiency|You gain Animal Handling, History, Insight, Performance or Persuasion, or a language.
+3|Born to the Saddle|Advantage on saves to stay mounted; land on your feet if you fall 10 feet or less; mounting costs only 5 feet.
+3|Unwavering Mark|A creature you hit in melee is marked until the end of your next turn. While within 5 feet of you it has disadvantage on attacks against others. If it damages another, on your next turn you can make a bonus-action attack with advantage for + half your level damage. Strength modifier times per long rest.
+7|Warding Maneuver|When you or a creature within 5 feet is hit, with a melee weapon or shield, use your reaction to add 1d8 to its AC; if it still hits, the damage is resisted. Constitution modifier times per long rest.
+10|Hold the Line|Creatures provoke when they move 5 feet or more within your reach, and your opportunity attack hits reduce their speed to 0.
+15|Ferocious Charger|Once per turn, after moving 10 feet straight, a creature you hit makes a Strength save (DC 8 + proficiency + Strength) or falls prone.
+18|Vigilant Defender|You get a special reaction for an opportunity attack on every other creature's turn.
+#fighter-echo-knight
+3|Manifest Echo|As a bonus action, create an echo within 15 feet (AC 14 + proficiency, 1 HP, immune to conditions, uses your saves). Move it 30 feet per turn freely; it vanishes over 30 feet from you at your turn's end. Swap places as a bonus action for 15 feet of movement. Your attacks can come from either space, and it can make your opportunity attacks.
+3|Unleash Incarnation|When you Attack, make one extra melee attack from the echo. Constitution modifier times per long rest.
+7|Echo Avatar|As an action, see and hear through your echo for 10 minutes, up to 1,000 feet away.
+10|Shadow Martyr|When a creature you see is attacked, use your reaction to teleport your echo beside it and take the attack. Once per short or long rest.
+15|Reclaim Potential|When your echo is destroyed by damage, gain 2d6 + Constitution temporary HP. Constitution modifier times per long rest.
+18|Legion of One|You can have two echoes. If you have no Unleash Incarnation uses at initiative, regain one.
+#fighter-eldritch-knight
+3|Spellcasting|You cast wizard spells with Intelligence. Most must be abjuration or evocation; those from 8th, 14th and 20th level can be any school. You can swap one at each level.
+3|Weapon Bond|After an hour-long ritual (up to two weapons), you can't be disarmed of a bonded weapon unless incapacitated, and can summon it as a bonus action on the same plane.
+7|War Magic|When you cast a cantrip with your action, make one weapon attack as a bonus action.
+10|Eldritch Strike|A creature you hit with a weapon has disadvantage on its next save against your spell before the end of your next turn.
+15|Arcane Charge|When you Action Surge, you can teleport up to 30 feet.
+18|Improved War Magic|When you cast any spell with your action, make one weapon attack as a bonus action.
+#fighter-psi-warrior
+3|Psionic Power|You have psionic dice equal to twice your proficiency bonus (d6; d8 at 5th, d10 at 11th, d12 at 17th), regained on a long rest, and one on a short rest as a bonus action. Protective Field: reaction, reduce damage to you or a creature within 30 feet by a die + Intelligence. Psionic Strike: once per turn after a weapon hit within 30 feet, add a die + Intelligence force. Telekinetic Movement: action, move a Large or smaller object or willing creature within 30 feet up to 30 feet; once per short rest free, or a die.
+7|Telekinetic Adept|Psi-Powered Leap: bonus action, fly twice your walking speed this turn; once per short rest, or a die. Telekinetic Thrust: Psionic Strike also forces a Strength save (DC 8 + proficiency + Intelligence) or prone or moved 10 feet.
+10|Guarded Mind|You resist psychic damage. If you start your turn charmed or frightened, spend a die to end it.
+15|Bulwark of Force|As a bonus action, up to Intelligence modifier creatures within 30 feet have half cover for 1 minute. Once per long rest, or a die.
+18|Telekinetic Master|Cast Telekinesis without a slot; while concentrating on it, make a weapon attack as a bonus action each turn. Once per long rest, or a die.
+#fighter-rune-knight
+3|Bonus Proficiencies|You gain smith's tools and Giant.
+3|Rune Carver|Inscribe runes on gear after a long rest (2 known; 3 at 7th, 4 at 10th, 5 at 15th). Each can be invoked once per short or long rest; DC 8 + proficiency + Constitution. Cloud: advantage on Sleight of Hand and Deception; reaction, redirect a hit on you or someone within 30 feet to another creature. Fire: double proficiency with tools; on a hit, 2d6 fire and Strength save or restrained, 2d6 fire each turn. Frost: advantage on Animal Handling and Intimidation; bonus action, +2 to Strength and Constitution checks and saves for 10 minutes. Stone: advantage on Insight, 120-foot darkvision; reaction, Wisdom save or charmed with speed 0 for 1 minute. From 7th, Hill: resist poison; bonus action, resist bludgeoning, piercing and slashing for 1 minute. Storm: advantage on Arcana, no surprise; bonus action, for 1 minute use your reaction to give advantage or disadvantage to a roll within 60 feet.
+3|Giant's Might|As a bonus action, become Large for 1 minute: advantage on Strength checks and saves, and once per turn +1d6 weapon damage. Proficiency bonus times per long rest.
+7|Runic Shield|When another creature within 60 feet is hit, use your reaction to make the attacker reroll. Proficiency bonus times per long rest.
+10|Great Stature|You grow 3d4 inches, and Giant's Might deals 1d8.
+15|Master of Runes|Invoke each rune twice per rest.
+18|Runic Juggernaut|Giant's Might deals 1d10, you can be Huge, and your reach rises by 5 feet.
+#fighter-samurai
+3|Bonus Proficiency|You gain History, Insight, Performance or Persuasion, or a language.
+3|Fighting Spirit|As a bonus action, gain advantage on weapon attacks this turn and 5 temporary HP (10 at 10th, 15 at 15th). Three times per long rest.
+7|Elegant Courtier|Add your Wisdom modifier to Persuasion checks. You gain Wisdom saves (or Intelligence or Charisma if you have them).
+10|Tireless Spirit|If you have no Fighting Spirit uses at initiative, regain one.
+15|Rapid Strike|Once per turn, give up advantage on an attack to make another attack against that target.
+18|Strength before Death|When you drop to 0 hit points, use your reaction to take an extra turn at once. Once per long rest.
+#monk-way-of-mercy
+3|Implements of Mercy|You gain Insight, Medicine and the herbalism kit, and a mask.
+3|Hand of Healing|As an action, spend 1 ki to heal by touch a martial arts die + Wisdom; or replace one Flurry of Blows strike with it for free.
+3|Hand of Harm|Once per turn on an unarmed hit, spend 1 ki to deal an extra martial arts die + Wisdom necrotic.
+6|Physician's Touch|Hand of Healing also ends a disease or blindness, deafness, paralysis, poison or stun. Hand of Harm also poisons until the end of your next turn.
+11|Flurry of Healing and Harm|Each Flurry strike can be a Hand of Healing, and one can carry Hand of Harm, for no extra ki.
+17|Hand of Ultimate Mercy|As an action, spend 5 ki to revive a creature dead no more than 24 hours with 4d10 + Wisdom HP, curing several conditions. Once per long rest.
+#monk-way-of-the-ascendant-dragon
+3|Draconic Disciple|Reroll a failed Intimidation or Persuasion with your reaction (once per long rest if it succeeds). Unarmed strikes can deal acid, cold, fire, lightning or poison. You know Draconic.
+3|Breath of the Dragon|When you Attack, replace one attack with a 20-foot cone or 30-by-5-foot line: Dexterity save, two martial arts dice of those types or half (three at 11th). Proficiency bonus times per long rest, then 2 ki.
+6|Wings Unfurled|When you use Step of the Wind, fly at your walking speed that turn. Proficiency bonus times per long rest.
+11|Aspect of the Wyrm|As a bonus action, a 10-foot aura for 1 minute: Frightful Presence (when created and as a bonus action, Wisdom save or frightened) or Resistance (you and allies resist one draconic type). Once per long rest, or 3 ki.
+17|Ascendant Aspect|Breath can cost 1 more ki for a 60-foot cone or 90-foot line dealing four dice; blindsight 10 feet; when you activate your Aspect, creatures you choose within 10 feet make a Dexterity save or take 3d10.
+#monk-way-of-the-astral-self
+3|Arms of the Astral Self|As a bonus action, spend 1 ki: creatures of your choice within 10 feet make a Dexterity save or take two martial arts dice of force. For 10 minutes, spectral arms let you use Wisdom for Strength checks and saves and for unarmed strikes, which reach 5 feet more and can deal force.
+6|Visage of the Astral Self|As a bonus action (or with the arms), spend 1 ki for 10 minutes: see in darkness 120 feet even magical; advantage on Insight and Intimidation; speak privately to one creature within 60 feet or be heard at 600.
+11|Body of the Astral Self|With both active: reaction to reduce acid, cold, fire, force, lightning or thunder damage by 1d10 + Wisdom; and once per turn add a martial arts die to the arms' damage.
+17|Awakened Astral Self|As a bonus action, spend 5 ki for all three for 10 minutes, with +2 AC and three attacks with the Attack action if all are with the arms.
+#monk-way-of-the-drunken-master
+3|Bonus Proficiencies|You gain Performance and brewer's supplies.
+3|Drunken Technique|When you Flurry, you also Disengage and gain +10 feet of speed that turn.
+6|Tipsy Sway|Standing from prone costs 5 feet. When a melee attack misses you, spend 1 ki as a reaction to make it hit another creature within 5 feet of you.
+11|Drunkard's Luck|Spend 2 ki to cancel disadvantage on an attack, check or save.
+17|Intoxicated Frenzy|Flurry gains up to three more attacks, each Flurry attack at a different creature.
+#monk-way-of-the-four-elements
+3|Disciple of the Elements|You know Elemental Attunement and one discipline below (more at 6th, 11th and 17th; swap one each time). Spells need no materials. From 5th, spend extra ki to raise a spell's level, up to 3 total ki (4 at 9th, 5 at 13th, 6 at 17th).
+3|Elemental disciplines|Elemental Attunement: minor elemental tricks. Fangs of the Fire Snake (1 ki): +10 feet of reach, fire strikes, 1 more ki for 1d10. Fist of Four Thunders (2): Thunderwave. Fist of Unbroken Air (2): Strength save, 3d10 bludgeoning, pushed 20 feet and prone, or half; +1d10 per extra ki. Rush of the Gale Spirits (2): Gust of Wind. Shape the Flowing River (1): shape water or ice. Sweeping Cinder Strike (2): Burning Hands. Water Whip (2): Dexterity save, 3d10 and prone or pulled 25 feet, or half. At 6th: Clench of the North Wind (3) Hold Person; Gong of the Summit (3) Shatter. At 11th: Flames of the Phoenix (4) Fireball; Mist Stance (4) Gaseous Form; Ride the Wind (4) Fly. At 17th: Breath of Winter (6) Cone of Cold; Eternal Mountain Defense (5) Stoneskin; River of Hungry Flame (5) Wall of Fire; Wave of Rolling Earth (6) Wall of Stone.
+#monk-way-of-the-kensei
+3|Path of the Kensei|Choose two kensei weapons (one melee, one ranged; more at 6th, 11th and 17th; no heavy or special, longbow allowed): they count as monk weapons. Agile Parry: if you make an unarmed strike with the Attack action while holding one, +2 AC until your next turn. Kensei's Shot: bonus action, ranged kensei hits deal +1d4 this turn. Way of the Brush: calligrapher's or painter's tools.
+6|One with the Blade|Kensei weapons count as magical. Deft Strike: once per turn, spend 1 ki to add a martial arts die to their damage.
+11|Sharpen the Blade|As a bonus action, spend up to 3 ki to give a kensei weapon that bonus to attack and damage for 1 minute (not if already magical with a bonus).
+17|Unerring Accuracy|Once per turn, reroll a missed monk weapon attack.
+#monk-way-of-the-long-death
+3|Touch of Death|When you drop a creature within 5 feet to 0, gain Wisdom + your level temporary HP.
+6|Hour of Reaping|As an action, creatures within 30 feet that can see you make a Wisdom save or are frightened until the end of your next turn.
+11|Mastery of Death|When you drop to 0, spend 1 ki to have 1 instead.
+17|Touch of the Long Death|As an action, spend 1 to 10 ki on a creature within 5 feet: Constitution save, 2d10 necrotic per ki or half.
+#monk-way-of-shadow
+3|Shadow Arts|Spend 2 ki to cast Darkness, Darkvision, Pass Without Trace or Silence without materials. You know Minor Illusion.
+6|Shadow Step|In dim light or darkness, as a bonus action teleport up to 60 feet to another such space you can see, with advantage on your first melee attack that turn.
+11|Cloak of Shadows|In dim light or darkness, as an action turn invisible until you attack, cast or enter bright light.
+17|Opportunist|When a creature within 5 feet is hit by someone else, use your reaction to make a melee attack against it.
+#monk-way-of-the-sun-soul
+3|Radiant Sun Bolt|A ranged attack (30 feet, Dexterity, monk weapon) dealing a martial arts die + Dexterity radiant, usable in the Attack action. Spend 1 ki for two more as a bonus action.
+6|Searing Arc Strike|After the Attack action, spend 2 ki to cast Burning Hands as a bonus action (more ki raises its level, up to half your level total).
+11|Searing Sunburst|As an action, a 20-foot sphere within 150 feet: Constitution save or 2d6 radiant; up to 3 ki adds 2d6 each. Not if behind total cover.
+17|Sun Shield|You shed light. When hit in melee, use your reaction to deal 5 + Wisdom radiant.

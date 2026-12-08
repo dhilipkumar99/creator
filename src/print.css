@@ -1,0 +1,39 @@
+/* The printed sheet. --k is the subclass or class color; --d is a dark version that stays readable on paper. */
+@media print {
+  @page { size: letter; margin: 11mm 11mm 12mm; }
+  :root { color-scheme: light; } html, body { overflow: visible; height: auto; background: #fff; color: #1d1812; font: 400 9.6pt/1.32 'Alegreya Sans', system-ui, sans-serif; color-scheme: light; }
+  #app { display: none; } #print { display: block; }
+  .doc { --d: color-mix(in oklab, var(--k) 38%, #1b120c); --t: color-mix(in oklab, var(--k) 9%, #fbf8f1); --r: color-mix(in oklab, var(--k) 45%, #b9ac95); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .doc svg { width: 1em; height: 1em; } .doc small { font-size: 7.6pt; color: #6b6256; font-weight: 400; } .doc p, .doc ul, .doc dl, .doc dd { margin: 0; }
+  .doc .bx { display: inline-block; width: 2.7mm; height: 2.7mm; border: .3mm solid var(--d); border-radius: .5mm; margin: 0 .5mm; vertical-align: -.3mm; background: #fff; }
+  .doc .pg + .pg { break-before: page; }
+
+  /* banner */
+  .doc .hero, .doc .bar { background: linear-gradient(100deg, var(--d), color-mix(in oklab, var(--d) 72%, var(--k))); color: #fff; border-radius: 2mm; position: relative; overflow: hidden; display: flex; align-items: center; gap: 5mm; }
+  .doc .hero { height: 38mm; padding: 0 6mm 0 5mm; border-bottom: 1.1mm solid var(--k); } .doc .hero img { height: 100%; width: 29mm; object-fit: cover; object-position: 50% 0; flex: none; }
+  .doc .hero > svg { position: absolute; right: -4mm; top: -5mm; width: 50mm; height: 50mm; opacity: .13; } .doc .hero > div { flex: 1; min-width: 0; z-index: 1; }
+  .doc h1 { font-size: 23pt; line-height: 1.1; } .doc .hero p { font-size: 11.5pt; opacity: .92; }
+  .doc .hero dl { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1mm 5mm; margin-top: 2mm; } .doc .hero dl div { border-bottom: .2mm solid #ffffff70; min-height: 4.6mm; display: flex; gap: 1.5mm; align-items: baseline; } .doc dt { font-size: 7.6pt; opacity: .8; } .doc dd { font-weight: 700; }
+  .doc .bar { padding: 2.2mm 4mm; margin-bottom: 3.5mm; border-bottom: .9mm solid var(--k); } .doc .bar svg { width: 8mm; height: 8mm; } .doc .bar h2 { font-size: 15pt; flex: 1; } .doc .bar p { text-align: right; font-size: 8.4pt; line-height: 1.2; } .doc .bar b { display: block; font-size: 10pt; }
+
+  /* front page */
+  .doc .vit { display: flex; gap: 2.2mm; margin: 2.8mm 0; } .doc .vit div { flex: 1; text-align: center; background: var(--t); border: .3mm solid var(--r); border-top: 1mm solid var(--d); border-radius: 1.2mm; padding: 1mm 1mm 1.2mm; } .doc .vit b { display: block; font: 700 17pt/1.1 Cinzel, serif; color: var(--d); } .doc .vit span { display: block; font-size: 8.2pt; font-weight: 700; line-height: 1.15; } .doc .vit small { display: block; line-height: 1.1; }
+  .doc .grid { display: grid; grid-template-columns: 23mm 53mm 1fr; gap: 2.8mm; height: 186mm; } .doc .grid > div { display: flex; flex-direction: column; gap: 2.2mm; min-height: 0; }
+  .doc .abs .ab { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; background: var(--t); border: .3mm solid var(--r); border-radius: 2mm; } .doc .ab span { font-size: 8.2pt; font-weight: 700; } .doc .ab b { font: 700 21pt/1.05 Cinzel, serif; color: var(--d); } .doc .ab u { background: var(--d); color: #fff; border-radius: 3mm; padding: 0 3mm; font-weight: 700; text-decoration: none; }
+  .doc .box { border: .3mm solid var(--r); border-radius: 1.6mm; padding: 0 2.4mm 1.6mm; } .doc .box h3 { font-size: 9.2pt; color: var(--d); margin: 0 -2.4mm 1.2mm; padding: .7mm 2.4mm; background: var(--t); border-bottom: .3mm solid var(--r); border-radius: 1.4mm 1.4mm 0 0; } .doc .fill { flex: 1; min-height: 12mm; }
+  .doc .sk li { display: flex; align-items: center; gap: 1.6mm; line-height: 1; padding: .75mm 0; } .doc .sk i { width: 2.5mm; height: 2.5mm; border: .3mm solid var(--d); border-radius: 50%; } .doc .sk .on i { background: var(--d); } .doc .sk .on { font-weight: 700; } .doc .sk b { width: 6mm; text-align: right; } .doc .sk small { margin-left: auto; text-transform: uppercase; font-size: 6.8pt; } .doc .grid > div:nth-child(2) .box:last-child, .doc .grid > div:nth-child(2) .box:last-child .sk { flex: 1; display: flex; flex-direction: column; } .doc .grid > div:nth-child(2) .box:last-child .sk { justify-content: space-between; }
+  .doc .hp > div { display: flex; gap: 2mm; } .doc .hp > div:first-of-type > * { flex: 1; height: 15mm; border: .3mm solid var(--r); border-radius: 1.2mm; position: relative; display: flex; flex-direction: column-reverse; align-items: center; justify-content: flex-end; } .doc .hp > div:first-of-type b { font: 700 17pt/1.2 Cinzel, serif; color: var(--d); } .doc .hp > div small { font: 400 7.6pt 'Alegreya Sans'; } .doc .hp > div:last-child { justify-content: space-between; margin-top: 1.4mm; font-size: 8.8pt; }
+  .doc .atk { width: 100%; border-collapse: collapse; } .doc .atk th { text-align: left; font-size: 7.8pt; color: #6b6256; } .doc .atk td { border-top: .2mm solid #d9d0bf; padding: .6mm 2mm .6mm 0; vertical-align: top; } .doc .atk td small { display: block; line-height: 1; }
+  .doc .slots { display: flex; flex-wrap: wrap; gap: .8mm 5mm; } .doc .slots b { margin-right: 1.2mm; color: var(--d); } .doc .prof p { font-size: 8.8pt; line-height: 1.25; }
+
+  /* abilities and spells */
+  .doc .flow { columns: 2; column-gap: 6mm; column-rule: .2mm solid #d9d0bf; } .doc .flow .group + .group { margin-top: 3.5mm; }
+  .doc .group > h3 { background: var(--t); border-left: 1.2mm solid var(--k); color: var(--d); font-size: 11.5pt; padding: .8mm 2.2mm; margin-bottom: 2mm; display: flex; justify-content: space-between; align-items: center; break-after: avoid; } .doc .group > h3 small { font-family: 'Alegreya Sans'; font-size: 8.6pt; }
+  .doc article { margin-bottom: 2.6mm; orphans: 3; widows: 3; font-size: 9.2pt; line-height: 1.28; } .doc article p + p, .doc article ul + p, .doc article p + ul { margin-top: .9mm; }
+  .doc h4 { display: flex; justify-content: space-between; align-items: baseline; gap: 2mm; margin: 0 0 .5mm; font-size: 10.6pt; color: var(--d); border-bottom: .25mm solid var(--r); break-after: avoid; } .doc h4 em { font-size: 8.2pt; font-weight: 500; color: #6b6256; }
+  .doc article li { padding-left: 3mm; position: relative; } .doc article li::before { content: ''; position: absolute; left: .6mm; top: 1.7mm; width: 1.1mm; height: 1.1mm; border-radius: 50%; background: var(--d); }
+  .doc article table { width: 100%; border-collapse: collapse; font-size: 8pt; margin: 1mm 0; } .doc article th, .doc article td { border: .2mm solid #cfc4ae; padding: .3mm 1.2mm; text-align: left; vertical-align: top; } .doc article th { background: var(--t); } .doc article tr { break-inside: avoid; }
+  .doc .now { font-weight: 700; color: var(--d); break-after: avoid; } .doc .opts { margin-top: 1.2mm; border-left: .5mm solid var(--r); padding-left: 2.2mm; } .doc .opts h5 { margin: 0 0 .6mm; font-size: 8.8pt; break-after: avoid; } .doc .opts > div { margin-bottom: .8mm; }
+  .doc .meta { display: grid; grid-template-columns: 1fr 1fr; gap: 0 3mm; font-size: 8.4pt; line-height: 1.22; color: #4c4438; break-inside: avoid; break-after: avoid; } .doc .meta b { color: var(--d); } .doc .meta span:last-child:nth-child(4) { overflow-wrap: anywhere; } .doc .tags { margin-top: .6mm; break-after: avoid; } .doc .tags i { display: inline-block; font-size: 7.8pt; font-weight: 700; line-height: 1.35; color: #fff; background: var(--d); border-radius: 2mm; padding: 0 2mm; margin-right: 1.2mm; }
+  .doc .legal { margin-top: 2mm; font-size: 7pt; color: #6b6256; }
+}
