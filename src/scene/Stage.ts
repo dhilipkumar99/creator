@@ -22,6 +22,9 @@ export interface Outfit {
   feats: { id: string; icon: string }[]; motes: string[]; shell: boolean;
   bg: string; floor: string;
 }
+/** Opacity of the class effects: magic circles, emblem and particles. The outline glow has its own AURA in glsl.ts. */
+const AURA = 0.5;
+
 export type Joint = 'head' | 'chest' | 'main' | 'off' | 'feet' | 'aura';
 export const ABILITY_COLOR: Record<Ability, string> = { str: '#ff5a3c', dex: '#5be38a', con: '#ffb43c', int: '#58a8ff', wis: '#b58aff', cha: '#ff6fc0' };
 
@@ -376,7 +379,7 @@ export class Stage {
     this.put('emblem', g, (t) => {
       const k = ease(Math.min(1, (t - born) / 1.1)); ring.rotation.z = t * 0.06 + (1 - k) * 2; fl.rotation.z = -t * 0.09;
       const pulse = 0.85 + 0.15 * Math.sin(t * 1.6);
-      ([[ring, 0.34 + p * 0.2, this.c1.value], [ic, 0.15 + p * 0.16, this.c2.value], [fl, 0.5, this.c1.value]] as const).forEach(([m, a, c]) => { const mt = m.material as THREE.MeshBasicMaterial; mt.opacity = a * k * pulse; mt.color.copy(c).multiplyScalar(1.15); });
+      ([[ring, 0.34 + p * 0.2, this.c1.value], [ic, 0.15 + p * 0.16, this.c2.value], [fl, 0.5, this.c1.value]] as const).forEach(([m, a, c]) => { const mt = m.material as THREE.MeshBasicMaterial; mt.opacity = a * k * pulse * AURA; mt.color.copy(c).multiplyScalar(1.15); });
       ring.scale.setScalar(0.6 + 0.4 * k); ic.scale.setScalar(1.35 - 0.35 * k);
     });
   }
@@ -388,7 +391,7 @@ export class Stage {
       geo.setAttribute('position', new THREE.BufferAttribute(new Float32Array(n * 3), 3)); geo.setAttribute('aSeed', new THREE.BufferAttribute(new Float32Array(n * 4).map(() => Math.random()), 4));
       const m = new THREE.ShaderMaterial({ vertexShader: S.fieldVert, fragmentShader: S.fieldFrag, transparent: true, depthWrite: false, blending: e.dark ? THREE.NormalBlending : THREE.AdditiveBlending,
         uniforms: { uTime: this.uTime, uScale: this.uScale, uPR: this.uPR, uSize: { value: e.size }, uSpeed: { value: e.speed }, uR: { value: e.r }, uH: { value: e.h * Math.max(0.7, this.h / H) }, uMode: { value: e.mode }, uGlyph: { value: glyph(e.g) }, uGain: { value: e.gain ?? 1 }, uSpin: { value: e.spin ?? 0 }, uTw: { value: e.tw ?? 0 }, uOn: { value: 0 }, uC1: e.dark ? { value: col('#05030c') } : this.c1, uC2: e.dark ? { value: col('#1a1030') } : this.c2 } });
-      const p = new THREE.Points(geo, m); p.frustumCulled = false; p.renderOrder = 18; p.userData.max = (e.dark ? 0.55 : 0.85) * (0.55 + 0.45 * o.power); g.add(p);
+      const p = new THREE.Points(geo, m); p.frustumCulled = false; p.renderOrder = 18; p.userData.max = AURA * (e.dark ? 0.55 : 0.85) * (0.55 + 0.45 * o.power); g.add(p);
     }
     const born = this.t;
     this.put('fields', g, (t) => g.children.forEach((p) => ((p as THREE.Points<THREE.BufferGeometry, THREE.ShaderMaterial>).material.uniforms.uOn.value = Math.min(1, (t - born) / 1.2) * p.userData.max)));
