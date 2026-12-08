@@ -1,0 +1,66 @@
+// Procedural arms. Each is built along +y with the grip at the origin, at its real proportions.
+import * as THREE from 'three';
+import type { Weapon } from '../rules';
+import { emblem } from './glyphs';
+
+const std = (color: string, metalness: number, roughness: number) => new THREE.MeshStandardMaterial({ color, metalness, roughness });
+const steel = std('#c8d0da', 1, 0.24), dark = std('#4a4f58', 1, 0.4), gold = std('#e0b64a', 1, 0.28), wood = std('#5b3a20', 0, 0.75), hide = std('#33201a', 0, 0.85), bone = std('#d8cbb0', 0, 0.6);
+steel.side = THREE.DoubleSide;
+
+const mesh = (g: THREE.BufferGeometry, m: THREE.Material, x = 0, y = 0, z = 0) => { const o = new THREE.Mesh(g, m); o.position.set(x, y, z); return o; };
+const rod = (r0: number, r1: number, y0: number, y1: number, m: THREE.Material, x = 0) => mesh(new THREE.CylinderGeometry(r1, r0, y1 - y0, 14), m, x, (y0 + y1) / 2);
+const ball = (r: number, m: THREE.Material, x = 0, y = 0, z = 0) => mesh(new THREE.SphereGeometry(r, 18, 12), m, x, y, z);
+const plate = (pts: number[][], d: number, m: THREE.Material, bevel = 0.012) => {
+  const s = new THREE.Shape(); pts.forEach(([x, y], i) => (i ? s.lineTo(x, y) : s.moveTo(x, y))); s.closePath();
+  const g = new THREE.ExtrudeGeometry(s, { depth: d, bevelEnabled: true, bevelThickness: d * 0.9, bevelSize: bevel, bevelSegments: 2 }); g.translate(0, 0, -d / 2);
+  return mesh(g, m);
+};
+const curve = (pts: number[][], r: number, m: THREE.Material, seg = 48) => mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts.map(([x, y, z = 0]) => new THREE.Vector3(x, y, z))), seg, r, 8), m);
+const wrap = (g: THREE.Group, y0: number, y1: number, r: number) => { g.add(rod(r, r, y0, y1, hide)); for (let y = y0; y <= y1; y += 0.028) { const t = mesh(new THREE.TorusGeometry(r, r * 0.16, 5, 14), dark, 0, y); t.rotation.set(Math.PI / 2, 0.25, 0); g.add(t); } };
+const mirror = (pts: number[][]) => [...pts, ...pts.slice().reverse().filter(([x]) => x > 0.001).map(([x, y]) => [-x, y])];
+
+export function buildWeapon(w: Weapon): THREE.Group {
+  const g = new THREE.Group(), L = w.len, add = (...o: THREE.Object3D[]) => g.add(...o);
+  switch (w.mesh) {
+    case 'sword': { const gr = Math.min(0.2, L * 0.2), bw = 0.026 + L * 0.016, b = L - gr;
+      add(plate(mirror([[0, b], [bw * 0.72, b - 0.12], [bw, 0.03]]).map(([x, y]) => [x, y + 0.02]), 0.006, steel, 0.008)); const f = plate(mirror([[0, b * 0.7], [bw * 0.22, 0.04]]), 0.012, dark, 0.003); add(f);
+      add(plate(mirror([[0, 0.035], [0.05, 0.02], [0.1 + L * 0.03, 0.035], [0.11 + L * 0.03, 0.0], [0.05, -0.012]]), 0.02, gold)); wrap(g, -gr + 0.02, -0.01, 0.017); add(ball(0.028, gold, 0, -gr), ball(0.014, std('#b01c2b', 0.2, 0.1), 0, -gr, 0.022)); break; }
+    case 'rapier': add(rod(0.011, 0.003, 0.02, L - 0.16, steel), curve([[0, 0.02], [0.07, 0.0], [0.06, -0.09], [0.0, -0.13]], 0.006, gold), curve([[0, 0.02], [-0.05, 0.02, 0.05], [0, 0.0, 0.07], [0.06, 0.01, 0.02]], 0.006, gold), mesh(new THREE.SphereGeometry(0.06, 20, 10, 0, 7, 0, 1.4), gold, 0, -0.02), rod(0.09, 0.09, 0.02, 0.024, gold)); g.children.at(-1)!.scale.set(1, 1, 0.18); wrap(g, -0.13, -0.01, 0.013); add(ball(0.022, gold, 0, -0.145)); break;
+    case 'dagger': add(plate(mirror([[0, L * 0.68], [0.026, L * 0.45], [0.03, 0.02]]), 0.005, steel, 0.006), plate(mirror([[0, 0.02], [0.065, 0.026], [0.07, 0.004], [0, -0.006]]), 0.014, gold)); wrap(g, -0.1, -0.01, 0.013); add(ball(0.02, gold, 0, -0.11)); break;
+    case 'scimitar': add(plate([[-0.02, 0], [-0.03, L * 0.3], [0.0, L * 0.58], [0.12, L * 0.86], [0.1, L * 0.62], [0.045, L * 0.3], [0.03, 0]], 0.006, steel, 0.008), plate(mirror([[0, 0.02], [0.08, 0.02], [0.09, -0.01], [0, -0.01]]), 0.018, gold)); wrap(g, -0.13, -0.01, 0.015); add(ball(0.024, gold, -0.01, -0.145)); break;
+    case 'axe': case 'greataxe': { const two = w.mesh === 'greataxe', H = L * 0.62, s = two ? 1.35 : 0.7 + L * 0.5; add(rod(0.018, 0.016, -L * 0.38, H + 0.06, wood)); wrap(g, -0.1, 0.06, 0.02);
+      const bl = [[0.02, H - 0.06 * s], [0.1 * s, H - 0.12 * s], [0.18 * s, H - 0.16 * s], [0.215 * s, H], [0.18 * s, H + 0.16 * s], [0.1 * s, H + 0.09 * s], [0.02, H + 0.05 * s]]; add(plate(bl, 0.012, steel, 0.012)); if (two) add(plate(bl.map(([x, y]) => [-x, y]), 0.012, steel, 0.012)); else add(plate([[-0.01, H + 0.03], [-0.1, H], [-0.01, H - 0.03]], 0.01, dark)); add(rod(0.032, 0.032, H - 0.06, H + 0.06, gold), mesh(new THREE.ConeGeometry(0.022, 0.12, 10), steel, 0, H + 0.12)); break; }
+    case 'hammer': { const H = L * 0.6, s = 0.55 + L * 0.55; add(rod(0.018, 0.016, -L * 0.4, H, wood)); wrap(g, -0.1, 0.06, 0.02); const hd = mesh(new THREE.CylinderGeometry(0.075 * s, 0.075 * s, 0.26 * s, 8), dark, 0, H); hd.rotation.z = Math.PI / 2; add(hd); for (const x of [-1, 1]) { const c = mesh(new THREE.CylinderGeometry(0.088 * s, 0.088 * s, 0.045 * s, 8), steel, x * 0.12 * s, H); c.rotation.z = Math.PI / 2; add(c); } add(mesh(new THREE.ConeGeometry(0.03, 0.12 * s, 8), steel, 0, H + 0.11 * s), mesh(new THREE.TorusGeometry(0.078 * s, 0.012, 8, 20), gold, 0, H)); g.children.at(-1)!.rotation.y = Math.PI / 2; break; }
+    case 'mace': { const H = L * 0.72; add(rod(0.018, 0.018, -L * 0.25, H, dark)); wrap(g, -0.12, 0.04, 0.021); const sp = w.id === 'morningstar'; add(ball(sp ? 0.075 : 0.045, sp ? dark : gold, 0, H)); for (let i = 0; i < (sp ? 14 : 7); i++) { if (sp) { const v = new THREE.Vector3().setFromSphericalCoords(1, Math.acos(1 - (2 * (i + 0.5)) / 14), i * 2.4); const c = mesh(new THREE.ConeGeometry(0.016, 0.07, 8), steel, v.x * 0.1, H + v.y * 0.1, v.z * 0.1); c.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), v); add(c); } else { const f = plate([[0.02, -0.09], [0.1, -0.03], [0.11, 0.03], [0.02, 0.09]], 0.008, steel, 0.004); f.position.y = H; f.rotation.y = (i / 7) * Math.PI * 2; add(f); } } add(ball(0.022, gold, 0, H + (sp ? 0.1 : 0.12))); break; }
+    case 'flail': add(rod(0.018, 0.016, -0.2, 0.3, wood)); wrap(g, -0.1, 0.06, 0.02); add(rod(0.024, 0.024, 0.26, 0.31, gold)); for (let i = 0; i < 6; i++) { const t = mesh(new THREE.TorusGeometry(0.018, 0.005, 6, 12), dark, 0.02 + i * 0.026, 0.33 - i * i * 0.006); t.rotation.y = i % 2 ? 1.57 : 0; add(t); } add(ball(0.065, dark, 0.2, 0.13)); for (let i = 0; i < 12; i++) { const v = new THREE.Vector3().setFromSphericalCoords(1, Math.acos(1 - (2 * (i + 0.5)) / 12), i * 2.4); const c = mesh(new THREE.ConeGeometry(0.014, 0.06, 8), steel, 0.2 + v.x * 0.085, 0.13 + v.y * 0.085, v.z * 0.085); c.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), v); add(c); } break;
+    case 'club': add(mesh(new THREE.LatheGeometry([[0.0, -0.18], [0.02, -0.18], [0.018, -0.02], [0.03, L * 0.3], [0.055, L * 0.62], [0.06, L * 0.75], [0.0, L * 0.8]].map(([x, y]) => new THREE.Vector2(x, y)), 12), wood)); wrap(g, -0.14, 0.02, 0.021); if (L > 0.6) for (let i = 0; i < 12; i++) { const a = i * 2.4, y = L * (0.45 + (i / 12) * 0.28); const c = mesh(new THREE.ConeGeometry(0.01, 0.06, 6), dark, Math.cos(a) * 0.07, y, Math.sin(a) * 0.07); c.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), new THREE.Vector3(Math.cos(a), 0, Math.sin(a))); add(c); } break;
+    case 'staff': add(curve([[0, -L * 0.45], [0.012, -0.1], [-0.01, 0.2], [0, L * 0.42]], 0.018, wood)); wrap(g, -0.08, 0.08, 0.022); add(curve([[0, L * 0.42], [0.06, L * 0.46], [0.06, L * 0.54], [0, L * 0.58], [-0.04, L * 0.54]], 0.012, wood), ball(0.034, new THREE.MeshStandardMaterial({ color: '#8fd4ff', emissive: '#5ab0ff', emissiveIntensity: 2.2 }), 0.008, L * 0.51)); break;
+    case 'spear': add(rod(0.014, 0.014, -L * 0.45, L * 0.42, wood)); wrap(g, -0.1, 0.08, 0.018); add(plate(mirror([[0, 0.2], [0.04, 0.07], [0.016, 0]]), 0.008, steel, 0.008)); g.children.at(-1)!.position.y = L * 0.42; add(rod(0.02, 0.02, L * 0.38, L * 0.43, gold), mesh(new THREE.ConeGeometry(0.014, 0.06, 8), dark, 0, -L * 0.47)); g.children.at(-1)!.rotation.x = Math.PI; break;
+    case 'trident': add(rod(0.015, 0.015, -L * 0.45, L * 0.36, dark)); wrap(g, -0.1, 0.08, 0.019); for (const x of [-1, 0, 1]) { if (x) add(curve([[0, L * 0.35], [x * 0.08, L * 0.36], [x * 0.085, L * 0.44]], 0.009, gold, 16)); const t = plate(mirror([[0, 0.17], [0.022, 0.05], [0.01, 0]]), 0.006, steel, 0.004); t.position.set(x * 0.085, x ? L * 0.43 : L * 0.38, 0); add(t); } break;
+    case 'glaive': add(rod(0.016, 0.016, -L * 0.48, L * 0.28, wood)); wrap(g, -0.1, 0.08, 0.02); add(plate([[-0.016, 0], [-0.02, 0.2], [0.03, 0.44], [0.075, 0.26], [0.06, 0.06], [0.016, 0]], 0.008, steel, 0.008)); g.children.at(-1)!.position.y = L * 0.28; add(rod(0.024, 0.024, L * 0.24, L * 0.29, gold)); break;
+    case 'halberd': { const H = L * 0.34; add(rod(0.016, 0.016, -L * 0.48, H + 0.1, wood)); wrap(g, -0.1, 0.08, 0.02); add(plate([[0.01, H - 0.06], [0.16, H - 0.13], [0.19, H], [0.15, H + 0.11], [0.01, H + 0.05]], 0.01, steel, 0.008), plate([[-0.01, H + 0.04], [-0.13, H - 0.01], [-0.01, H - 0.03]], 0.01, steel, 0.006), plate(mirror([[0, 0.24], [0.026, 0.06], [0.012, 0]]), 0.008, steel, 0.005)); g.children.at(-1)!.position.y = H + 0.08; add(rod(0.026, 0.026, H - 0.08, H + 0.1, gold)); break; }
+    case 'pick': add(rod(0.018, 0.016, -0.22, L * 0.6, wood)); wrap(g, -0.1, 0.06, 0.02); add(plate([[-0.06, 0.03], [0.02, 0.045], [0.2, -0.05], [0.02, -0.01], [-0.06, -0.02]], 0.014, steel, 0.008)); g.children.at(-1)!.position.y = L * 0.58; add(rod(0.026, 0.026, L * 0.53, L * 0.63, gold)); break;
+    case 'sickle': add(rod(0.016, 0.014, -0.12, 0.08, wood), plate([[0, 0.08], [0.0, 0.2], [0.09, 0.31], [0.21, 0.28], [0.25, 0.18], [0.19, 0.245], [0.1, 0.25], [0.04, 0.18], [0.03, 0.08]], 0.006, steel, 0.006)); break;
+    case 'bow': { const h = L * 0.52; add(curve([[0.1, h], [0.06, h * 0.9], [-0.06, h * 0.5], [-0.02, 0], [-0.06, -h * 0.5], [0.06, -h * 0.9], [0.1, -h]].map(([x, y]) => [x - 0.0, y]), 0.014, wood), curve([[0.095, h - 0.01], [0.095, 0], [0.095, -h + 0.01]], 0.003, bone, 4)); wrap(g, -0.06, 0.06, 0.019); g.children.slice(2).forEach((o) => (o.position.x -= 0.02)); for (const s of [-1, 1]) add(ball(0.016, gold, 0.1, s * h)); const ar = new THREE.Group(); const sh = mesh(new THREE.CylinderGeometry(0.005, 0.005, 0.62, 6), wood); sh.rotation.z = Math.PI / 2; const tip = mesh(new THREE.ConeGeometry(0.016, 0.06, 8), steel, -0.33); tip.rotation.z = Math.PI / 2; ar.add(sh, tip); ar.position.x = -0.2; add(ar); break; }
+    case 'crossbow': { const s = L / 0.62; const st = mesh(new THREE.BoxGeometry(0.045, 0.5, 0.06), wood, 0, 0.08); add(st, curve([[-0.26, 0.2], [-0.14, 0.29], [0, 0.31], [0.14, 0.29], [0.26, 0.2]], 0.014, dark), curve([[-0.26, 0.2], [0, 0.1, 0.04], [0.26, 0.2]], 0.003, bone, 8), rod(0.006, 0.006, 0.08, 0.4, wood), mesh(new THREE.ConeGeometry(0.015, 0.05, 8), steel, 0, 0.42), mesh(new THREE.TorusGeometry(0.035, 0.007, 6, 16), dark, 0, 0.36)); g.scale.setScalar(s); break; }
+    case 'dart': add(rod(0.008, 0.006, -0.06, 0.1, wood), mesh(new THREE.ConeGeometry(0.014, 0.07, 8), steel, 0, 0.13)); for (let i = 0; i < 3; i++) { const f = plate([[0, 0], [0.03, -0.03], [0.03, -0.06], [0, -0.04]], 0.002, std('#b01c2b', 0, 0.8), 0.001); f.position.y = -0.02; f.rotation.y = i * 2.1; add(f); } break;
+    case 'sling': add(curve([[0, 0], [0.06, 0.18], [0.16, 0.26], [0.22, 0.2]], 0.008, hide), curve([[0.22, 0.2], [0.14, 0.12], [0.02, 0.02]], 0.006, hide), ball(0.04, std('#777', 0, 0.9), 0.22, 0.2)); break;
+    case 'whip': wrap(g, -0.14, 0.06, 0.016); add(curve([[0, 0.06], [0.05, 0.26], [0.22, 0.4], [0.36, 0.28], [0.3, 0.1], [0.16, 0.12], [0.18, 0.26], [0.34, 0.36], [0.52, 0.2]], 0.009, hide, 90), ball(0.022, gold, 0, -0.15)); break;
+    case 'blowgun': add(rod(0.016, 0.016, -0.35, 0.45, wood), rod(0.02, 0.02, -0.36, -0.32, gold), rod(0.02, 0.02, 0.1, 0.12, hide)); break;
+    default: for (let i = -3; i <= 3; i++) { add(curve([[i * 0.06, 0.4], [i * 0.07, 0.15, 0.05], [i * 0.03, -0.1]], 0.005, bone, 12)); if (i < 3) add(curve([[-0.2, 0.36 - i * 0.07], [0, 0.32 - i * 0.07, 0.06], [0.2, 0.36 - i * 0.07]], 0.005, bone, 12)); }
+  }
+  return g;
+}
+
+export function buildShield(icon: string, color: string): THREE.Group {
+  const g = new THREE.Group();
+  const s = new THREE.Shape(); s.moveTo(0, 0.36); s.bezierCurveTo(0.12, 0.33, 0.2, 0.32, 0.27, 0.34); s.bezierCurveTo(0.31, 0.05, 0.22, -0.26, 0, -0.42); s.bezierCurveTo(-0.22, -0.26, -0.31, 0.05, -0.27, 0.34); s.bezierCurveTo(-0.2, 0.32, -0.12, 0.33, 0, 0.36);
+  const bend = (geo: THREE.BufferGeometry) => { const p = geo.attributes.position; for (let i = 0; i < p.count; i++) p.setZ(i, p.getZ(i) - p.getX(i) ** 2 * 0.9); geo.computeVertexNormals(); return geo; };
+  const face = new THREE.ExtrudeGeometry(s, { depth: 0.02, bevelEnabled: true, bevelSize: 0.01, bevelThickness: 0.01, curveSegments: 20 });
+  const c = new THREE.Color(color).multiplyScalar(0.35);
+  g.add(mesh(bend(face), new THREE.MeshStandardMaterial({ color: c, metalness: 0.65, roughness: 0.4 })));
+  g.add(mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(s.getPoints(16).map((p) => new THREE.Vector3(p.x, p.y, 0.02 - p.x * p.x * 0.9)), true), 120, 0.018, 8, true), gold));
+  const em = mesh(bend(new THREE.PlaneGeometry(0.72, 0.72, 12, 1)), new THREE.MeshBasicMaterial({ map: emblem(icon), color: new THREE.Color(color).multiplyScalar(0.7), transparent: true, depthWrite: false }), 0, 0.02, 0.045);
+  g.add(em);
+  return g;
+}

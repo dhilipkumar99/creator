@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Creator: 5e character builder</title>
+  <meta name="description" content="Build a D&D 5e hero like a video game character: pick a race, class, weapons, armor and feats and watch each one appear on the figure.">
+  <meta name="theme-color" content="#0d0c0b">
+  <meta property="og:title" content="Creator: 5e character builder">
+  <meta property="og:description" content="Pick a race, class, weapons, armor and feats and watch each one appear on your hero.">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+</head>
+<body>
+  <main id="app">
+    <div id="stage" aria-hidden="true"></div>
+    <div id="callouts"></div>
+    <header id="top"></header>
+    <nav id="rail" aria-label="Steps"></nav>
+    <section id="panel" aria-live="off"></section>
+    <aside id="sheet" aria-label="Character sheet"></aside>
+    <footer id="plate"></footer>
+    <div id="toast" role="status"></div>
+  </main>
+  <section id="print" aria-hidden="true"></section>
+  <noscript>Creator needs JavaScript.</noscript>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
