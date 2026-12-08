@@ -225,17 +225,17 @@ export const dotFrag = /* glsl */ `varying vec3 vC; varying float vA; void main(
 export const fieldVert = /* glsl */ `
   attribute vec4 aSeed; uniform float uTime,uSize,uScale,uPR,uSpeed,uR,uH,uOn,uTw; uniform int uMode; uniform vec3 uC1,uC2;
   varying vec3 vC; varying float vA; varying float vRot; varying float vK;
-  const float TAU=6.28318;
+  const float TAU=6.28318, TURN=.2; // TURN: rotation speed
   void main(){
     float life=fract(aSeed.x+uTime*uSpeed*(.6+.8*aSeed.y)); float a=aSeed.z*TAU; float r=uR*sqrt(.08+.92*aSeed.w); vec3 p; float al=sin(life*3.1416);
     if(uMode==0){ p=vec3(cos(a)*r+sin(uTime*1.3+aSeed.x*30.)*.06,life*uH,sin(a)*r); }                       // rise
     else if(uMode==1){ p=vec3(cos(a)*r+sin(uTime*.8+aSeed.x*30.)*.18,(1.-life)*uH,sin(a)*r); }                // fall
-    else if(uMode==2){ a+=uTime*uSpeed*6.*(.5+aSeed.y*.5); p=vec3(cos(a)*uR*(.75+.4*aSeed.w),uH*(.08+.84*aSeed.x)+sin(uTime*1.2+aSeed.w*20.)*.06,sin(a)*uR*(.75+.4*aSeed.w)); al=.5+.5*sin(uTime*2.+aSeed.x*40.); } // orbit
-    else if(uMode==3){ a=aSeed.z*TAU+life*TAU*1.4; p=vec3(cos(a)*uR*(1.-.25*life),life*uH,sin(a)*uR*(1.-.25*life)); }  // helix
+    else if(uMode==2){ a+=uTime*uSpeed*6.*TURN*(.5+aSeed.y*.5); p=vec3(cos(a)*uR*(.75+.4*aSeed.w),uH*(.08+.84*aSeed.x)+sin(uTime*1.2+aSeed.w*20.)*.06,sin(a)*uR*(.75+.4*aSeed.w)); al=.5+.5*sin(uTime*2.+aSeed.x*40.); } // orbit
+    else if(uMode==3){ a=aSeed.z*TAU+life*TAU*1.4*TURN; p=vec3(cos(a)*uR*(1.-.25*life),life*uH,sin(a)*uR*(1.-.25*life)); }  // helix
     else if(uMode==4){ p=vec3(cos(a)*r*(.4+life*1.1),.05+aSeed.y*.25*uH*life,sin(a)*r*(.4+life*1.1)); al*=.6; }          // ground mist
     else { p=vec3(cos(a)*r,uH*aSeed.x,sin(a)*r)+.14*vec3(sin(uTime*.7+aSeed.x*40.),sin(uTime*.9+aSeed.y*40.),cos(uTime*.6+aSeed.z*40.)); al=.5+.5*sin(uTime*(1.+uTw*3.)*(1.+aSeed.y)+aSeed.w*40.); } // hover
     vec4 mv=modelViewMatrix*vec4(p,1.); gl_Position=projectionMatrix*mv;
-    vC=mix(uC1,uC2,aSeed.y); vA=al*uOn; vRot=aSeed.w*TAU+uTime*(aSeed.y-.5)*1.6; vK=aSeed.x;
+    vC=mix(uC1,uC2,aSeed.y); vA=al*uOn; vRot=aSeed.w*TAU+uTime*(aSeed.y-.5)*1.6*TURN; vK=aSeed.x;
     gl_PointSize=uSize*uPR*(uScale/-mv.z)*(.55+.9*aSeed.y);
   }`;
 export const fieldFrag = /* glsl */ `
