@@ -19,3 +19,11 @@ npm run build
 Pushing to `main` tests, builds and deploys to GitHub Pages.
 
 Spell text is from the SRD 5.1 by Wizards of the Coast LLC ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). Icons are from [game-icons.net](https://game-icons.net) ([CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)). Unofficial fan project, not affiliated with Wizards of the Coast.
+
+## Build guide
+
+`src/advisor.ts` rates every option for the hero as they stand and can finish a build. Race, subclass, feat, spell and ability ratings are from [RPGBOT](https://rpgbot.net); armor, weapons and backgrounds are worked out from the rules. To refresh the ratings from the spreadsheet (needs `openpyxl`):
+
+    python3 tools/build_guide.py path/to/rpgbot_5e_class_recommendations.xlsx
+
+Only names and ratings are stored. The article text stays on RPGBOT, which the app links to.

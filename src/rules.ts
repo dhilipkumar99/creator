@@ -30,8 +30,10 @@ export interface Character {
   base: Record<Ability, number>; method: 'array' | 'points' | 'free'; racePicks: Ability[];
   bg: string | null; skills: string[]; armor: string | null; shield: boolean; main: string | null; off: string | null;
   boosts: Boost[]; spells: string[]; alignment: string;
+  /** how the player likes to fight; tilts the build guide */
+  style: string | null;
 }
-export const blank = (): Character => ({ name: '', race: 'human', look: 0, cls: null, sub: null, level: 1, base: { str: 15, dex: 14, con: 13, int: 12, wis: 10, cha: 8 }, method: 'array', racePicks: [], bg: null, skills: [], armor: null, shield: false, main: null, off: null, boosts: [], spells: [], alignment: 'True Neutral' });
+export const blank = (): Character => ({ name: '', race: 'human', look: 0, cls: null, sub: null, level: 1, base: { str: 15, dex: 14, con: 13, int: 12, wis: 10, cha: 8 }, method: 'array', racePicks: [], bg: null, skills: [], armor: null, shield: false, main: null, off: null, boosts: [], spells: [], alignment: 'True Neutral', style: null });
 
 export const mod = (n: number) => Math.floor((n - 10) / 2);
 export const sign = (n: number) => (n >= 0 ? `+${n}` : `−${-n}`);

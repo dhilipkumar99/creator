@@ -12,6 +12,7 @@ export function sanitize(x: unknown): Character {
   const ids = (v: unknown, t: Record<string, unknown>) => (Array.isArray(v) ? [...new Set(v.filter((s): s is string => typeof s === 'string' && Object.hasOwn(t, s)))] : []);
   if (typeof o.name === 'string') c.name = o.name.slice(0, 40);
   if (typeof o.alignment === 'string') c.alignment = o.alignment.slice(0, 20);
+  if (typeof o.style === 'string' && ['damage', 'tank', 'control', 'support', 'cunning'].includes(o.style)) c.style = o.style;
   c.race = key(o.race, RACE) ?? c.race;
   c.look = Math.max(0, Math.min(RACE[c.race].looks.length - 1, Number(o.look) | 0));
   c.cls = key(o.cls, CLASS); c.sub = key(o.sub, SUBCLASS); if (c.sub && SUBCLASS[c.sub].cls !== c.cls) c.sub = null;
