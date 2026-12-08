@@ -314,7 +314,7 @@ export class App {
   // ── chrome ────────────────────────────────────────────────────
 
   private top() {
-    $('#top').innerHTML = `<h1>Creator</h1><div class="tools">
+    $('#top').innerHTML = `<div class="tools">
       <button data-do="auto" class="gold" title="Fill in everything you have not chosen yet with the best options">${icon('fairy-wand')}<span>Auto-build</span></button>
       <button data-do="codex" title="Tier lists for every class">${icon('open-book')}<span>Codex</span></button>
       <button data-do="random" title="Random hero">${icon('perspective-dice-six')}<span>Random</span></button>
